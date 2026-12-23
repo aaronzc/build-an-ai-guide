@@ -2221,7 +2221,7 @@
      "body": [
       {
        "t": "p",
-       "text": "**Cloudflare Web Analytics is not enabled on this deployment.** The site is served as a static export on Cloudflare Pages, and no Cloudflare beacon script or token is configured in the build at this check. The build runs no analytics: there is no Google Analytics tag, no Meta pixel and no other measurement script."
+       "text": "**Cloudflare Web Analytics is enabled on this site.** The site is a static export on Cloudflare Pages, and the live build loads Cloudflare's Web Analytics beacon script (static.cloudflareinsights.com/beacon.min.js) to measure page views, referrers, approximate country and loading performance. Cloudflare Web Analytics does not use cookies for this measurement. No Google Analytics tag, Meta pixel or other measurement script is installed."
       },
       {
        "t": "p",
@@ -2229,7 +2229,7 @@
       },
       {
        "t": "p",
-       "text": "If analytics is enabled later, this section will name the script and the data it sends before the change goes live. It will not describe a script the site does not load."
+       "text": "The site does not build reader profiles or link analytics data to the pass planner's local selections. If the analytics setup changes later, this section will be updated before or with the change."
       },
       {
        "t": "checked",
@@ -2293,7 +2293,7 @@
      "body": [
       {
        "t": "p",
-       "text": "**Effective date: 23 December 2026.** This is the first published version of this policy, written for the pages.dev deployment and the scripts installed there."
+       "text": "**Effective date: 23 December 2026.** This is the first published version of this policy for this guide, covering the buildanai.top deployment and the scripts installed there."
       },
       {
        "t": "p",
