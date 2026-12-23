@@ -1,0 +1,87 @@
+{
+  "routes": [
+    "/",
+    "/codes",
+    "/how-to-play",
+    "/game-passes",
+    "/pc-parts",
+    "/ai-training",
+    "/data-center",
+    "/updates",
+    "/about",
+    "/privacy",
+    "/contact"
+  ],
+  "media_routes": [
+    "/",
+    "/how-to-play"
+  ],
+  "assets": [
+    {
+      "id": "listing-hero",
+      "kind": "listing_preview",
+      "path": "/media/listing-hero.png",
+      "route": "/",
+      "width": 768,
+      "height": 432,
+      "sha256": "57668affb27d923ca7a87e464b845baa8c9ffcdf6ca1755ddba823a95f32d77f",
+      "alt": "Official Roblox listing artwork for Build an AI by dog go brrrrr: an open-frame PC rig in a loft at night",
+      "rights_basis": "Official Roblox listing artwork for universe 10776505075, stored locally for the fan guide under the same lawful-use basis as the rest of this portfolio's game guides.",
+      "caption": "Official Roblox listing artwork for Build an AI by dog go brrrrr (universe 10776505075). It is promotional art, not a gameplay screenshot."
+    },
+    {
+      "id": "game-icon",
+      "kind": "entity_chip",
+      "path": "/media/game-icon.png",
+      "route": "/how-to-play",
+      "width": 512,
+      "height": 512,
+      "sha256": "f9038a272e2174a9961eaaecd82fcb31ea3e3e3024f471f18f3c918043c0d9fd",
+      "alt": "Build an AI game icon on Roblox: an open-frame PC rig with glowing fans",
+      "rights_basis": "Official Roblox listing artwork for universe 10776505075, stored locally for the fan guide under the same lawful-use basis as the rest of this portfolio's game guides.",
+      "caption": "Official game icon for Build an AI (512×512)."
+    }
+  ],
+  "declared_none": {
+    "passIcons": "Pass rows render text-only in this release; pass icons are not fetched.",
+    "videos": "No YouTube embed is rendered in this release; three walkthroughs are linked as text."
+  },
+  "footer": {
+    "identity": "Build an AI Guide",
+    "tagline": "A fan-made guide to Build an AI on Roblox, checked against the official records.",
+    "guides": {
+      "aria": "Guide pages",
+      "links": [
+        { "href": "/codes", "label": "Codes" },
+        { "href": "/how-to-play", "label": "How to Play" },
+        { "href": "/game-passes", "label": "Game Passes" },
+        { "href": "/pc-parts", "label": "PC Parts" },
+        { "href": "/ai-training", "label": "AI Training" },
+        { "href": "/data-center", "label": "Data Center" },
+        { "href": "/updates", "label": "Updates" }
+      ]
+    },
+    "official": {
+      "aria": "Official links",
+      "links": [
+        {
+          "href": "https://www.roblox.com/games/125668991074299/Build-an-AI",
+          "label": "Play Build an AI on Roblox"
+        },
+        {
+          "href": "https://www.roblox.com/groups/462910444",
+          "label": "dog go brrrrr group"
+        }
+      ]
+    },
+    "site": {
+      "aria": "Site",
+      "links": [
+        { "href": "/about", "label": "About" },
+        { "href": "/privacy", "label": "Privacy" },
+        { "href": "/contact", "label": "Contact" }
+      ]
+    },
+    "copyright": "Build an AI Guide"
+  }
+}

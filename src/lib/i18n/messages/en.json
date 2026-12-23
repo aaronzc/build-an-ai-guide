@@ -1,0 +1,2389 @@
+{
+ "common": {
+  "siteName": "Build an AI Guide",
+  "skipToContent": "Skip to content",
+  "navLabel": "Primary navigation",
+  "primaryNavLabel": "Primary navigation",
+  "more": "More",
+  "menu": "Menu",
+  "language": "Language",
+  "languageSwitcherAria": "Language",
+  "footerSources": "Data checked 23 December 2026.",
+  "footerContact": "Contact",
+  "footerPrivacy": "Privacy",
+  "footerAbout": "About",
+  "lastUpdated": "Checked {checkedDate}",
+  "siteShort": "Build an AI",
+  "defaultTitle": "Build an AI Guide: Codes, Passes, PC Parts and Data Center",
+  "defaultDescription": "A dated fan guide to Build an AI on Roblox: the garage-to-data-center loop, PC parts, AI training, all game passes and seven community-reported codes, checked 23 December 2026.",
+  "footerBlurb": "A fan-made guide to Build an AI on Roblox, checked against the official records.",
+  "footerCopyright": "© {year} {siteName}",
+  "nextSteps": "Next steps",
+  "footer": {
+   "guidesAria": "Guide pages",
+   "guidesHeading": "Guides",
+   "officialAria": "Official links",
+   "officialHeading": "Official",
+   "siteAria": "Site",
+   "siteHeading": "Site",
+   "labels": {
+    "/": "Home",
+    "/codes": "Codes",
+    "/how-to-play": "How to Play",
+    "/game-passes": "Game Passes",
+    "/pc-parts": "PC Parts",
+    "/ai-training": "AI Training",
+    "/data-center": "Data Center",
+    "/updates": "Updates",
+    "/about": "About",
+    "/privacy": "Privacy",
+    "/contact": "Contact",
+    "official:play": "Play Build an AI on Roblox",
+    "official:group": "dog go brrrrr group"
+   }
+  },
+  "notFound": {
+   "title": "Page not found",
+   "h1": "Page not found",
+   "body": "That page does not exist on this guide.",
+   "home": "Go to the home page"
+  }
+ },
+ "nav": {
+  "/": "Home",
+  "/codes": "Codes",
+  "/how-to-play": "How to Play",
+  "/game-passes": "Game Passes",
+  "/pc-parts": "PC Parts",
+  "/ai-training": "AI Training",
+  "/data-center": "Data Center",
+  "/updates": "Updates",
+  "/about": "About",
+  "/privacy": "Privacy",
+  "/contact": "Contact"
+ },
+ "data": {
+  "labels": {
+   "active": "Official",
+   "reported": "Community-reported",
+   "expired": "Expired",
+   "copy": "Copy",
+   "copied": "Copied",
+   "forSale": "For sale",
+   "notForSale": "Not on sale",
+   "notPublished": "Not published",
+   "noValue": "—",
+   "recordCreated": "Record created",
+   "recordUpdated": "Record updated",
+   "mediaCredit": "Official Roblox listing",
+   "currency": "R$",
+   "confirmations": "{count} dated tables",
+   "descriptionHidden": "The public pass record returns this description masked with # characters, so its contents cannot be read here.",
+   "recordPlaying": "Playing now",
+   "recordVisits": "Visits",
+   "recordFavourites": "Favorites",
+   "recordUpvotes": "Upvotes",
+   "recordDownvotes": "Downvotes",
+   "recordMaxPlayers": "Max players per server",
+   "recordBadges": "Published badges",
+   "status": {
+    "official": "Official",
+    "community": "Community-reported",
+    "single-report": "Single report",
+    "active": "Active",
+    "reported": "Community-reported",
+    "expired": "Expired"
+   },
+   "offSale": "Off sale"
+  },
+  "media": {
+   "homeHero": {
+    "alt": "Official Roblox listing artwork for Build an AI by dog go brrrrr: an open-frame PC rig in a loft at night",
+    "caption": "Official Roblox listing artwork for Build an AI by dog go brrrrr (universe {universeId}). It is promotional art, not a gameplay screenshot."
+   },
+   "gameIcon": {
+    "alt": "Build an AI game icon on Roblox: an open-frame PC rig with glowing fans",
+    "caption": "Official game icon for Build an AI (512×512)."
+   }
+  }
+ },
+ "pages": {
+  "/": {
+   "meta": {
+    "title": "Build an AI on Roblox: Codes, Passes, PC Parts and Data Center Guide",
+    "description": "A dated guide to Build an AI on Roblox: the garage-to-data-center loop, PC parts, AI training, game passes, codes and the December 2026 update record."
+   },
+   "h1": "Build an AI Guide",
+   "blocks": [
+    {
+     "t": "hero",
+     "kicker": "Roblox simulation · checked {checkedDate}",
+     "lead": "Build an AI is a Roblox simulation from dog go brrrrr (group {groupId}, place {placeId}). You carry parts into a garage, fit the cards, chips, fans and power by hand, plug every cable, then train an AI generation by generation and grow the operation into a data center. This independent guide was checked on {checkedDate} against the official Roblox records, and every community-reported detail is labelled as such.",
+     "ctas": [
+      {
+       "label": "Start with how to play",
+       "href": "/how-to-play"
+      },
+      {
+       "label": "See the 7 codes",
+       "href": "/codes"
+      }
+     ],
+     "aside": [
+      {
+       "t": "figure",
+       "media": "homeHero",
+       "caption": "Official Roblox listing artwork for Build an AI by dog go brrrrr (universe {universeId}). It is promotional art, not a gameplay screenshot."
+      },
+      {
+       "t": "checked",
+       "text": "Listing and game record checked {checkedDate}."
+      }
+     ],
+     "stats": [
+      {
+       "label": "Playing now",
+       "value": "{playing}"
+      },
+      {
+       "label": "Visits",
+       "value": "{visits}"
+      },
+      {
+       "label": "Favorites",
+       "value": "{favourites}"
+      },
+      {
+       "label": "Server size",
+       "value": "{maxPlayers}"
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "what-is",
+     "title": "What Build an AI actually is",
+     "body": [
+      {
+       "t": "p",
+       "text": "The name is shared with a much larger subject. If you searched for how to build an AI application, an AI agent or a machine-learning model, that is software advice and this page will not answer it. This guide covers only the Roblox game **Build an AI** by the group **dog go brrrrr**. The game is a 3D simulation: you assemble a physical computer, keep its power and heat in check, and watch a model train on a screen inside the game."
+      },
+      {
+       "t": "p",
+       "text": "The official listing describes the whole arc in six lines. It opens with a computer built by hand in a garage, then moves the player through a city loft and a brick warehouse full of server racks, and finishes with a desert plot where an architect and a crew build a data center. Every page on this site is built from that listing, the public game record, the eight published pass records, and dated community reports where the official record is silent."
+      },
+      {
+       "t": "features",
+       "spacing": "mt-4",
+       "items": [
+        "**Garage start** — build a computer by hand, plug it in and train your own AI (official listing).",
+        "**Parts by hand** — carry the boxes in and fit cards, chips, fans and power yourself (official listing).",
+        "**Cables and limits** — plug in every cable, but do not trip the breaker or let the room overheat (official listing).",
+        "**Training** — watch the AI learn on screen, generation after generation, and earn cash from it (official listing).",
+        "**Tests and ranking** — ace tests for an S grade and climb the Top models board (official listing).",
+        "**Expansion** — move from the garage to a city loft, then a brick warehouse, then buy desert land for the biggest data center yet (official listing)."
+       ]
+      },
+      {
+       "t": "checked",
+       "text": "Official listing description checked {gamesDate}.",
+       "links": [
+        {
+         "label": "Build an AI on Roblox",
+         "href": "{playUrl}"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "loop",
+     "title": "The loop in six steps",
+     "body": [
+      {
+       "t": "p",
+       "text": "The official description is a sequence, and the game follows it: each step makes the next one possible. A first session should expect to repeat the middle four steps several times before the first move."
+      },
+      {
+       "t": "steps",
+       "items": [
+        "**Order and carry the parts.** Boxes arrive and you carry them in yourself; the listing makes carrying a deliberate step, not an automatic unlock.",
+        "**Fit the components.** Cards, chips, fans and power go into the computer by hand. The [PC Parts](/pc-parts) page lists every part the official records name.",
+        "**Plug in every cable.** Power and the other leads have to be connected before the machine runs; the listing pairs this step with its warning about the breaker and room heat.",
+        "**Boot and train.** The AI learns on screen generation after generation, and each finished model earns cash. [AI Training](/ai-training) explains the levers the records publish.",
+        "**Ace tests for an S grade.** Test results feed the Top models board. The official record names the S grade but publishes no score threshold.",
+        "**Expand the building.** A city loft, then a brick warehouse with server racks, then desert land for a data center. [Data Center](/data-center) tracks each stage."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "december",
+     "title": "What the records show on 23 December 2026",
+     "body": [
+      {
+       "t": "p",
+       "text": "The public game record was last updated on {gameUpdated} (record stamp {gameUpdatedStamp}). Its listing carries a line marked **NEW** that is not in the earlier five-line arc: *buy land out in the desert, hire an architect and a crew builds your biggest data center yet*. The listing gives no price, plot size or unlock condition for that land, so this guide does not print one."
+      },
+      {
+       "t": "p",
+       "text": "The pass table also moved in December. **Third Contract Slot** was created on 14 December 2026, last updated on 19 December 2026, and is on sale at {contractPrice} R$ with the text “Run three contracts at once. Forever.” **Borealis PC** has a record created on 8 December 2026 but is not on sale at this check, so it is shown without a price. Both changes are detailed on [Game Passes](/game-passes) and placed in order on [Updates](/updates)."
+      },
+      {
+       "t": "p",
+       "text": "Nothing else in the official picture suggests a wipe or a reset. The record carries {visits} visits, {playing} players in game and {favourites} favorites at the 23 December 2026 read. It publishes **zero badges**, so there is no badge ladder to complete on this site."
+      },
+      {
+       "t": "checked",
+       "text": "Game, group and pass records checked {checkedDate}.",
+       "links": [
+        {
+         "label": "Official game record",
+         "href": "{playUrl}"
+        },
+        {
+         "label": "dog go brrrrr group",
+         "href": "{groupUrl}"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "numbers",
+     "title": "The official numbers behind this page",
+     "body": [
+      {
+       "t": "p",
+       "text": "These figures come from the Roblox game record for universe {universeId}, read on {checkedDate}. They move daily; the date is part of the figure."
+      },
+      {
+       "t": "data",
+       "kind": "records",
+       "headers": [
+        "Field",
+        "Value"
+       ],
+       "caption": "Official Build an AI game record, checked {checkedDate}."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "tasks",
+     "title": "Pick the page for your question",
+     "body": [
+      {
+       "t": "p",
+       "text": "Six task pages cover the game, and How to Play is the overview that ties them together. If you have never played, read [How to Play](/how-to-play) first: it explains the background, the loop and the rules, and links to every task page. The cards below follow the same order."
+      },
+      {
+       "t": "cards",
+       "items": [
+        {
+         "href": "/codes",
+         "kicker": "Codes",
+         "title": "Seven working codes",
+         "body": "The community-reported strings, rewards, redemption steps and the cases where a code fails."
+        },
+        {
+         "href": "/how-to-play",
+         "kicker": "Overview",
+         "title": "How to Play",
+         "body": "The loop in order, the rules that limit a session and every element the listing names."
+        },
+        {
+         "href": "/game-passes",
+         "kicker": "Purchase",
+         "title": "Game Passes",
+         "body": "All eight records, seven on sale, exact descriptions and a pass budget planner."
+        },
+        {
+         "href": "/pc-parts",
+         "kicker": "Hardware",
+         "title": "PC Parts",
+         "body": "Cards, chips, fans, power, cables and every part name the records print."
+        },
+        {
+         "href": "/ai-training",
+         "kicker": "Progress",
+         "title": "AI Training",
+         "body": "Generations, tests, the S grade, the Top models board and cash multipliers."
+        },
+        {
+         "href": "/data-center",
+         "kicker": "Expansion",
+         "title": "Data Center",
+         "body": "Garage to city loft, brick warehouse and the new desert plot."
+        },
+        {
+         "href": "/updates",
+         "kicker": "Timeline",
+         "title": "Updates",
+         "body": "Every dated record stamp, newest first, and the December changes."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "limits",
+     "title": "What this guide can and cannot tell you",
+     "body": [
+      {
+       "t": "p",
+       "text": "The official record is unusually clear about the loop and unusually quiet about numbers. That split decides what appears here as fact and what appears as a labelled community report."
+      },
+      {
+       "t": "features",
+       "items": [
+        "**Official facts:** the game identity, creator, place and universe IDs, the six players per server, the current visits, favorites and votes, the listing text, the eight pass records and their prices, and the zero published badges.",
+        "**Community-reported facts:** the seven codes, the wattage of the garage circuits, the two-cable requirement, cooling advice, the Mail app location for contracts and the player-reported production plateau. Each is marked Community-reported and carries a check date.",
+        "**Not published anywhere we read:** test score thresholds, grade cut-offs, drop odds inside GPU Crates, a generation cap, the desert land price and any detailed list of what the Starter Pack contains."
+       ]
+      },
+      {
+       "t": "p",
+       "text": "When a page cannot answer something, it says the records are silent instead of filling the gap with a guess. The [About](/about) page explains how corrections are handled."
+      }
+     ]
+    },
+    {
+     "t": "faq",
+     "id": "faq",
+     "title": "Build an AI: quick answers",
+     "items": [
+      {
+       "q": "Is Build an AI free on Roblox?",
+       "a": "Yes. The game record carries no Robux entry price and lists the experience as free to play; the paid items are optional game passes, seven of which are on sale at the 23 December 2026 check."
+      },
+      {
+       "q": "How many players can join one Build an AI server?",
+       "a": "The official record sets the server cap at 6 players. There is no published private-server option on the game record."
+      },
+      {
+       "q": "Does Build an AI have codes?",
+       "a": "The official listing prints no codes. Seven strings are listed by multiple dated community tables and are shown on the Codes page as Community-reported, with redemption steps and failure cases."
+      },
+      {
+       "q": "What is the newest Build an AI update?",
+       "a": "The game record was last updated on 23 December 2026. The newest line in the listing is the desert data center: buy land, hire an architect and a crew builds your biggest data center yet."
+      },
+      {
+       "q": "Is this the same as learning to build AI software?",
+       "a": "No. This site covers the Roblox game Build an AI by dog go brrrrr. It is a simulation about assembling PCs and training an in-game model, not a coding or machine-learning course."
+      }
+     ]
+    },
+    {
+     "t": "afterNext",
+     "items": [
+      {
+       "href": "/how-to-play",
+       "label": "How to Play",
+       "body": "Start here if the game is new to you."
+      },
+      {
+       "href": "/codes",
+       "label": "Codes",
+       "body": "The seven community-reported strings."
+      }
+     ]
+    }
+   ]
+  },
+  "/codes": {
+   "meta": {
+    "title": "Build an AI Codes (December 2026): 7 Working Codes, Community-Reported",
+    "description": "Seven Build an AI codes reported by multiple dated community tables, checked 23 December 2026, with rewards, redemption steps and failure cases."
+   },
+   "h1": "Build an AI Codes",
+   "blocks": [
+    {
+     "t": "hero",
+     "kicker": "Community-reported · checked {codesDate}",
+     "lead": "The official Build an AI listing printed no codes on 23 December 2026. Seven strings are listed as working by six or more dated community tables, and every row below is labelled Community-reported. Rewards are shown as the tables describe them; none of these rows is an official code issued by the developer in a public listing.",
+     "aside": [
+      {
+       "t": "checked",
+       "text": "Official listing and seven community tables checked {codesDate}."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "answer",
+     "title": "The short answer",
+     "body": [
+      {
+       "t": "p",
+       "text": "There are **seven community-reported codes** at this check: **80KCCU**, **DESERT**, **SANDSTORM**, **40KCCU**, **20KCCU**, **GARAGE** and **OVERCLOCK**. The two newest lines in the community tables are 80KCCU, first listed on 15 December 2026, and the desert pair DESERT and SANDSTORM, first listed on 11 December 2026. Three older strings have been listed since 6 December 2026."
+      },
+      {
+       "t": "p",
+       "text": "There is no developer-issued list to compare against. The official listing description checked on {codesDate} is the same six-line gameplay arc that appears on the home page; it has no ACTIVE CODES block, no code strings and no redemption instructions. That is why the status column below says Community-reported on every row rather than Official."
+      },
+      {
+       "t": "checked",
+       "text": "Official listing checked {codesDate}.",
+       "links": [
+        {
+         "label": "Build an AI listing",
+         "href": "{playUrl}"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "codes-table",
+     "title": "All seven community-reported codes",
+     "body": [
+      {
+       "t": "p",
+       "text": "Each row shows the exact string, the reward as the tables print it, how many closed tables were reading it at the check, the first date it appeared and the date it was last checked. Use the copy button to avoid the one-digit difference between 80KCCU and 40KCCU."
+      },
+      {
+       "t": "data",
+       "kind": "codes",
+       "headers": [
+        "Code",
+        "Reward",
+        "Status",
+        "First listed",
+        "Checked"
+       ],
+       "caption": "Community-reported Build an AI codes, checked {codesDate}."
+      },
+      {
+       "t": "p",
+       "spacing": "mt-3",
+       "muted": true,
+       "text": "Reward notes belong to their own row. Two tables list 10 minutes for DESERT and SANDSTORM while the rest say 15 minutes; the majority reading is shown and the split is noted. No table publishes drop odds for the GPU Crates."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "redeem",
+     "title": "How to redeem a code",
+     "body": [
+      {
+       "t": "p",
+       "text": "The official listing gives no redemption path, so these steps are the one the dated community tables describe. If your menu looks different, look for a Game tab or a code box inside Settings before assuming the code is broken."
+      },
+      {
+       "t": "data",
+       "kind": "redemptionSteps"
+      },
+      {
+       "t": "p",
+       "spacing": "mt-3",
+       "text": "The entry point is a **Settings** menu with a **Game** tab, according to the community tables read on {codesDate}; several also name **M** as a shortcut that opens the menu. The box accepts the string as printed. A timed boost starts the moment it is accepted, so redeem DESERT, SANDSTORM, GARAGE or OVERCLOCK when a model is actually training or earning."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "rewards",
+     "title": "What each reward is worth",
+     "body": [
+      {
+       "t": "p",
+       "text": "The seven rewards fall into three groups: GPU Crates, timed multipliers and one cosmetic. They do different jobs, and the tables do not value them in R$ or cash."
+      },
+      {
+       "t": "features",
+       "items": [
+        "**GPU Crates (40KCCU gives two, 20KCCU gives one).** A crate yields a graphics card according to the community tables; one table says the 20KCCU crate opens immediately. No table prints the odds or the card pool, so the fair expectation is “a card”, not a named model. Compare with the [PC Parts](/pc-parts) page, where every card the official passes name is listed.",
+        "**Timed cash boosts (DESERT 2x cash for 15 minutes, GARAGE 2x cash for 10 minutes).** These multiply what your models earn while the clock runs. They are most useful after you already have a working rig and a model that finishes generations, not before your first sale.",
+        "**Timed training boosts (SANDSTORM 2x training for 15 minutes, OVERCLOCK 2x training for 10 minutes).** These speed up training for a short window. Stack them with a session where you can stay in the game; the clock does not pause while you are away.",
+        "**Marble statue (80KCCU).** A cosmetic of your own avatar, listed by the newest tables as a decoration rather than a stat. It does not change cash or training as far as the tables say."
+       ]
+      },
+      {
+       "t": "p",
+       "text": "The permanent versions of the same two multipliers are sold as passes: **2x Cash** at {doubleCashPrice} R$ and **2x Compute** at {doubleComputePrice} R$. A code boost is a free sample of the same idea for minutes rather than forever. The [Game Passes](/game-passes) page compares them with exact pass text."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "failures",
+     "title": "Why a code can fail",
+     "body": [
+      {
+       "t": "p",
+       "text": "A rejected string is not proof that the whole list is wrong. These are the failure cases the tables describe, in the order worth checking."
+      },
+      {
+       "t": "data",
+       "kind": "failureCases"
+      },
+      {
+       "t": "p",
+       "spacing": "mt-3",
+       "text": "Because the official listing prints no expiry dates, a code can stop working between checks with no announcement. The check date on every row is the only honest freshness signal this page can give you."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "new-codes",
+     "title": "Where new codes appear",
+     "body": [
+      {
+       "t": "p",
+       "text": "The listing is not where they appear. At the 23 December 2026 check the official description carried no code block at all, while community tables were already listing the December strings. New codes surface in those tables first and are repeated by video coverage; a code video published on 22 December 2026 (28 views at check) titled its list of December codes, and code pages were still being updated on 22 and 23 December."
+      },
+      {
+       "t": "p",
+       "text": "Treat a code as a lead until you redeem it in your own server. A string that only one table prints, or that has no reward attached, is weaker evidence than a row repeated by six tables. This page lists only strings that met the multi-table bar at the check; a code that appears nowhere else is not added on speculation."
+      },
+      {
+       "t": "p",
+       "text": "If a new code is confirmed by several tables after this date, it belongs in a later check of this page, not in a guess printed today. The [Updates](/updates) page records the check dates and the dated community coverage behind them."
+      }
+     ]
+    },
+    {
+     "t": "faq",
+     "id": "faq",
+     "title": "Build an AI codes: common questions",
+     "items": [
+      {
+       "q": "Are these Build an AI codes official?",
+       "a": "No. They are community-reported: at least six dated public code tables listed each string on 23 December 2026, and the official Roblox listing printed no codes at that check."
+      },
+      {
+       "q": "Which Build an AI code gives the most?",
+       "a": "The tables do not rank rewards. 40KCCU gives two GPU Crates, 80KCCU gives a marble statue, and the other four give timed boosts of 10 or 15 minutes. Their value depends on whether you need cards, cash or training time."
+      },
+      {
+       "q": "Do Build an AI codes expire?",
+       "a": "No expiry date is published. The tables still listed all seven as working on 23 December 2026, but a code can be retired at any time."
+      },
+      {
+       "q": "Can I redeem the same Build an AI code twice?",
+       "a": "The failure notes say a code can be rejected because it was already redeemed on the account. Plan on one redemption per account per string."
+      }
+     ]
+    },
+    {
+     "t": "afterNext",
+     "items": [
+      {
+       "href": "/game-passes",
+       "label": "Game Passes",
+       "body": "Permanent versions of the cash and training boosts."
+      },
+      {
+       "href": "/pc-parts",
+       "label": "PC Parts",
+       "body": "Where a GPU Crate card fits in a build."
+      }
+     ]
+    }
+   ]
+  },
+  "/how-to-play": {
+   "meta": {
+    "title": "How to Play Build an AI on Roblox: Loop, Rules and First Session",
+    "description": "The Build an AI loop from parts delivery to AI generations, tests and data center expansion, with the rules that limit a first session."
+   },
+   "h1": "How to Play Build an AI",
+   "blocks": [
+    {
+     "t": "hero",
+     "kicker": "Overview",
+     "lead": "Build an AI is a Roblox {genre} game by dog go brrrrr, published as place {placeId} in universe {universeId}. The game record was created on {gameCreated} and each server holds up to {maxPlayers} players. This page explains the background, the loop in order, the rules that limit a session and every element the listing names, then links every task page.",
+     "aside": [
+      {
+       "t": "chip",
+       "media": "gameIcon",
+       "caption": "Official game icon for Build an AI."
+      },
+      {
+       "t": "checked",
+       "text": "Background facts checked {checkedDate}."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "background",
+     "title": "Background: what you are playing",
+     "body": [
+      {
+       "t": "p",
+       "text": "You start in a garage with a computer to build. The official listing asks you to carry boxes in and fit the parts yourself, then plug in every cable without tripping the breaker or letting the room overheat. That is the physical half of the game. The other half happens on screen: the AI learns generation after generation, earns cash, sits tests for a grade and climbs a board of top models."
+      },
+      {
+       "t": "p",
+       "text": "The name makes the game easy to confuse with software tutorials. It is not one. There is no code to write and no API to call; the “AI” is a simulation you feed with a working computer. The developer is the group **dog go brrrrr** (group ID {groupId}), whose owner is Fifth_5; the group had {groupMembers} members at the 23 December 2026 check. The game record shows {visits} visits, {playing} players in game, {favourites} favorites and {upVotes} upvotes against {downVotes} downvotes."
+      },
+      {
+       "t": "p",
+       "text": "One detail matters for a first session: the server holds {maxPlayers} players, not a crowd. The listing does not describe co-op rules, trading or shared builds, and the public record lists no badges. Treat the game as a small-server simulation with a personal progression path."
+      },
+      {
+       "t": "data",
+       "kind": "identity",
+       "headers": [
+        "Identifier",
+        "Value"
+       ],
+       "caption": "Official Build an AI identifiers, checked {checkedDate}."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "loop",
+     "title": "The core loop, in order",
+     "body": [
+      {
+       "t": "p",
+       "text": "The listing reads as six bullets, and the order is the actual dependency chain. Parts cannot be fitted before they arrive, the machine cannot train before the cables are in, and cash does not appear until a model finishes work. The loop then repeats with better parts and more machines."
+      },
+      {
+       "t": "steps",
+       "items": [
+        "**Order parts and carry the boxes in.** The listing treats delivery and carrying as play, not as a menu. Parts arrive as boxes and you fit them by hand.",
+        "**Fit cards, chips, fans and power.** These are the four component groups the listing names. A build that is missing one of them is not the build the listing describes. [PC Parts](/pc-parts) explains each group and the named parts that appear in the pass records.",
+        "**Plug in every cable.** The listing says every cable, and pairs it with two failure warnings: do not trip the breaker, do not let the room overheat. Community guides add that a rig needs both a power lead and a network lead before it trains.",
+        "**Boot the machine and start training.** The AI learns on screen, generation after generation. The official record says the models earn cash; [AI Training](/ai-training) collects the levers that change how fast or how much.",
+        "**Run the tests.** The listing says to ace the tests for an S grade. It names no other grade and no pass mark, so a first session should treat the S as the target and the test screen as the place to learn the rest.",
+        "**Climb the Top models board.** The board is named in the listing as the competitive read on your model. No formula, entry count or reset window is published.",
+        "**Expand.** When the garage is full, the next stage is a city loft, then a brick warehouse with server racks, then a desert plot and a data center. [Data Center](/data-center) covers the move order."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "rules",
+     "title": "Rules that limit a run",
+     "body": [
+      {
+       "t": "p",
+       "text": "The listing publishes no fail state, no timer and no score cut-off. What it does publish are limits on the physical build. Community guides fill in some numbers, and those numbers are marked as community reports because the listing does not print them."
+      },
+      {
+       "t": "features",
+       "items": [
+        "**Breaker — official warning, community numbers.** The listing says plugging cables carelessly can trip the breaker. Community guides read on {factsDate} describe the starting garage as two 1,800 W circuits and say a breaker trips when a circuit is overloaded. The wattage is their reading, not the listing’s.",
+        "**Heat — official warning, community numbers.** The listing says not to let the room overheat. Community guides describe a hot room slowing training and name opening the garage door, filling fan slots and adding cooling as fixes. No official temperature is published.",
+        "**Cables — official instruction, community detail.** The listing says plug in every cable. Community beginner guides add that a rig needs a power lead to a wall outlet and a network lead to the router or switch; a missing lead stops training.",
+        "**Parts — official list, no prices.** Cards, chips, fans and power are named, with no part prices in the game record. Pass records name specific parts included in paid packs, but not their standalone prices.",
+        "**Server size — {maxPlayers} players.** The official cap is small, so a public server is a handful of players. No private-server option is listed on the game record.",
+        "**Time — untimed.** Nothing in the official record describes an event timer, a wipe or a limited season. Pass descriptions use the word “Forever” for their effects.",
+        "**Money — cash, no published rate.** Models earn cash, but no per-generation rate, per-part value or income table is published in the official record. Community videos use their own measured figures and those are not official."
+       ]
+      },
+      {
+       "t": "checked",
+       "text": "Community readings checked {factsDate}; official listing checked {gamesDate}."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "elements",
+     "title": "Every element the listing names",
+     "body": [
+      {
+       "t": "p",
+       "text": "The official description names these elements. Each line says what the listing states and where the detail lives, so nothing here is an element invented to fill a menu."
+      },
+      {
+       "t": "features",
+       "items": [
+        "**Garage** — the first building, where the computer is assembled by hand. See [Data Center](/data-center).",
+        "**Computer** — the machine you build; the listing names cards, chips, fans and power as its parts. See [PC Parts](/pc-parts).",
+        "**Cables** — every one has to be plugged in; the listing warns about the breaker. See [PC Parts](/pc-parts).",
+        "**Breaker** — the electrical limit the listing warns about; community guides give the circuit figures. See [PC Parts](/pc-parts).",
+        "**Room heat** — the other physical limit; the listing says the room can overheat. See [AI Training](/ai-training) for how community guides connect heat to training.",
+        "**AI model** — what trains on screen, generation after generation. See [AI Training](/ai-training).",
+        "**Cash** — what models earn; the listing gives no rate table. See [AI Training](/ai-training).",
+        "**Tests and S grade** — the grading target named in the listing. See [AI Training](/ai-training).",
+        "**Top models board** — the ranking the listing names. See [AI Training](/ai-training).",
+        "**City loft** — the second building. See [Data Center](/data-center).",
+        "**Brick warehouse** — the third building, full of server racks. See [Data Center](/data-center).",
+        "**Desert land and data center** — the newest line, with an architect and a crew. See [Data Center](/data-center).",
+        "**Passes** — optional Robux items, eight records, seven on sale. See [Game Passes](/game-passes).",
+        "**Codes** — seven community-reported strings, none printed in the listing. See [Codes](/codes)."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "first-session",
+     "title": "Your first session, step by step",
+     "body": [
+      {
+       "t": "p",
+       "text": "This is the order that gets a new player from an empty garage to a first finished generation without wasting a purchase. It combines the official loop with community-reported details, which are marked."
+      },
+      {
+       "t": "steps",
+       "items": [
+        "**Read the first order screen before carrying anything.** The listing's loop begins with boxes; carrying them is your job, and a delivery you did not plan for can crowd the garage.",
+        "**Fit one machine completely before starting a second.** Cards, chips, fans and power all go in; skipping a fan or a power unit is how a build fails the listing's own warnings.",
+        "**Run both cables.** Community guides say the power lead goes to a wall outlet and the network lead to the router; check both ends before blaming the parts.",
+        "**Boot and watch the first generation.** Training is visible on screen. Let one model finish before buying training boosts; a boost spent with no model running is wasted.",
+        "**Test when the test is offered.** The S grade is the only grade the listing names. If a run fails a test, change one variable at a time: a part, a cable or the room heat.",
+        "**Sell the output and reinvest in parts, not in a second building.** The loft is a move, not an upgrade you can undo; the listing gives no price for it.",
+        "**Only then consider a pass.** The [Game Passes](/game-passes) page and its planner show what each one does before you spend Robux."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "mistakes",
+     "title": "Mistakes a first session usually makes",
+     "body": [
+      {
+       "t": "p",
+       "text": "These are the failure points the community keeps naming, each tied to the official warning it comes from."
+      },
+      {
+       "t": "features",
+       "items": [
+        "**Stacking everything on one circuit.** The listing warns about the breaker; community guides say the fix is spreading cables across circuits, not buying more machines.",
+        "**Ignoring the room temperature.** The listing warns about overheating; community guides say a hot room slows training, which turns a hardware problem into a cash problem.",
+        "**Forgetting the network cable.** A rig with power but no network lead does not join the training pool, according to community beginner guides.",
+        "**Buying a 2x pass before the free loop works.** Both multipliers act on output; with no finished generation there is nothing to multiply. The pass descriptions themselves promise a multiplier, not a starter computer.",
+        "**Redeeming timed codes while idle.** DESERT, SANDSTORM, GARAGE and OVERCLOCK run on 10- or 15-minute clocks according to the code tables; start them with a session in front of you.",
+        "**Trusting an unrepeatable code string.** The listing prints no codes; a string seen once is a lead, not a fact. The [Codes](/codes) page only carries rows repeated across dated tables."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "task-links",
+     "title": "Every task page",
+     "body": [
+      {
+       "t": "p",
+       "text": "Each page below owns one part of the game and links back here. The list is complete: there are no hidden task pages beyond these six and the three site pages in the footer."
+      },
+      {
+       "t": "links",
+       "items": [
+        {
+         "label": "Codes",
+         "href": "/codes",
+         "body": "Seven community-reported strings, rewards and redemption steps."
+        },
+        {
+         "label": "Game Passes",
+         "href": "/game-passes",
+         "body": "Eight pass records, seven on sale, and the budget planner."
+        },
+        {
+         "label": "PC Parts",
+         "href": "/pc-parts",
+         "body": "Cards, chips, fans, power, cables and the named hardware."
+        },
+        {
+         "label": "AI Training",
+         "href": "/ai-training",
+         "body": "Generations, tests, S grade, Top models and the cash levers."
+        },
+        {
+         "label": "Data Center",
+         "href": "/data-center",
+         "body": "Garage, city loft, brick warehouse and desert land."
+        },
+        {
+         "label": "Updates",
+         "href": "/updates",
+         "body": "Every dated record stamp and the December changes."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "faq",
+     "id": "faq",
+     "title": "Build an AI: first-session questions",
+     "items": [
+      {
+       "q": "What do you do first in Build an AI?",
+       "a": "Order and carry parts into the garage, fit cards, chips, fans and power, plug in every cable, then boot the machine and start training. The official listing describes this order."
+      },
+      {
+       "q": "Can you play Build an AI alone?",
+       "a": "Yes. The game is a simulation with a six-player server cap; the listing describes a personal garage-to-data-center path and no team requirement."
+      },
+      {
+       "q": "What happens if the breaker trips?",
+       "a": "The listing warns that careless cabling can trip it but prints no reset procedure. Community guides say to unplug some load from the overloaded circuit and reset the breaker at the panel."
+      },
+      {
+       "q": "How do you get an S grade?",
+       "a": "The listing names the S grade as the target of the tests but publishes no score threshold or grade list. Train the model, run the tests and adjust one variable at a time."
+      }
+     ]
+    },
+    {
+     "t": "afterNext",
+     "items": [
+      {
+       "href": "/pc-parts",
+       "label": "PC Parts",
+       "body": "Start with the hardware the listing names."
+      },
+      {
+       "href": "/ai-training",
+       "label": "AI Training",
+       "body": "Then read how the model earns and grades."
+      }
+     ]
+    }
+   ]
+  },
+  "/game-passes": {
+   "meta": {
+    "title": "Build an AI Game Passes: All 8 Prices, What They Do and What to Buy First",
+    "description": "All 8 Build an AI game passes with official prices, exact descriptions, the 7 on sale, the off-sale Borealis PC and a pass budget planner."
+   },
+   "h1": "Build an AI Game Passes",
+   "blocks": [
+    {
+     "t": "hero",
+     "kicker": "Purchase decision · checked {passesDate}",
+     "lead": "Build an AI has **eight pass records** at the 23 December 2026 check: **seven are on sale** for a combined {passTotal} R$, and one, Borealis PC, is not on sale and carries no price. This page prints the exact official description of each pass, the record dates, the arithmetic of the bundles, and a planner you can use to price a selection before you open the Roblox shop.",
+     "aside": [
+      {
+       "t": "checked",
+       "text": "All eight pass records checked {passesDate}. Prices are Robux, as returned by the public pass API."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "table",
+     "title": "All eight passes and what the record says",
+     "body": [
+      {
+       "t": "p",
+       "text": "The table is ordered by price, cheapest first, with the off-sale pass at the end. The description column is the text the pass record carries, not a paraphrase. Where the public API masks a description with # characters, the page says so instead of filling it in."
+      },
+      {
+       "t": "data",
+       "kind": "passes",
+       "headers": [
+        "Pass",
+        "Price",
+        "Official description",
+        "Sale status"
+       ],
+       "caption": "Build an AI game passes from the official pass API, checked {passesDate}."
+      },
+      {
+       "t": "p",
+       "spacing": "mt-3",
+       "muted": true,
+       "text": "The combined price of the seven on-sale passes is {passTotal} R$, arithmetic over the seven prices in this table. The most expensive is {highestPassName} at {highestPassPrice} R$; the cheapest are Express Delivery and Starter Pack at {expressPrice} R$ each."
+      }
+     ]
+    },
+    {
+     "t": "tool",
+     "id": "planner",
+     "kind": "passPlanner",
+     "title": "Pass budget planner",
+     "intro": "Select the passes you are considering and the planner adds the official prices and lists the exact descriptions of what you would get. Nothing is sent anywhere: the selection is kept in this browser only, and the reset button clears it.",
+     "labels": {
+      "fanMade": "Fan-made planning tool · official prices only",
+      "legend": "Choose passes",
+      "currency": "R$",
+      "totalLabel": "Total:",
+      "totalEmpty": "—",
+      "countLabel": "{count} passes selected",
+      "empty": "No passes selected. Tick a pass to see its price and what its description includes.",
+      "reset": "Reset selection",
+      "localNote": "The selection is stored in this browser's localStorage under buildanai.passPlanner.v1. No account, upload or request is involved; prices are the 23 December 2026 records and may change in the shop.",
+      "descriptionHidden": "The public pass record returns this description masked with # characters, so its contents cannot be read here.",
+      "note": "Borealis PC is not listed here because it is not on sale and has no price."
+     }
+    },
+    {
+     "t": "section",
+     "id": "each-pass",
+     "title": "What each pass gives you — and what it does not",
+     "body": [
+      {
+       "t": "p",
+       "text": "A multiplier only multiplies something that already exists. Read each pass against your own bottleneck: cash, training time, delivery time, hardware or contracts."
+      },
+      {
+       "t": "features",
+       "items": [
+        "**2x Cash — {doubleCashPrice} R$, forever.** The record says “Everything your models earn, doubled. Forever.” It does not say it speeds training, adds parts or raises the test grade. The word “everything” is the record’s own; no stacking formula with VIP is published.",
+        "**2x Compute — {doubleComputePrice} R$, forever.** “Your models train twice as fast. Forever.” It acts on training speed, not on the cash each finished model pays. If your sessions are spent waiting for a generation, this is the direct lever; if you cannot afford parts, it does nothing for that.",
+        "**Express Delivery — {expressPrice} R$.** “Every order lands at your door right away. No more waiting for parts.” It removes a wait; it does not include parts, slots or a discount. Its value grows with how often you order.",
+        "**VIP — {vipPrice} R$.** “+10% cash, a VIP chat tag and the Stanza Aurora case, a white glass PC case with RGB lights.” It is a small permanent cash bonus plus a cosmetic case and a chat tag. It does not print a training bonus. At {vipPrice} R$ it costs more than 2x Cash for +10% rather than a doubling, so it is a later pick for most budgets.",
+        "**OP Pack — {opPackPrice} R$, one time.** A bundle: the shop-only Varro Halo 160, two Varro Apex 40s, the Stanza Aurora case, a Hearth 1600, two Tally 32 GB and $30,000, delivered to your door. “One time only” is in the text. It does not say the items are otherwise unobtainable except for the Halo, which the record calls shop-only.",
+        "**Starter Pack — {starterPrice} R$.** The record exists and is on sale, but the public description is masked with # characters. Its contents cannot be read here. Check the in-game shop before buying; this page will not guess what is inside.",
+        "**Third Contract Slot — {contractPrice} R$, forever.** “Run three contracts at once. Forever.” It raises the number of simultaneous contracts to three. It does not say it unlocks contracts; community guides describe contracts as a free feature reached through the Mail app.",
+        "**Borealis PC — not on sale, no price.** The record describes “the Stanza Borealis: a liquid-cooled tower, built and ready. Two Varro Halos, 320 TF, runs 10 degrees cooler than the room. Delivered to your door.” It is a finished tower, not a multiplier. It cannot be bought at this check."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "bundles",
+     "title": "Bundle arithmetic: what the same Robux buys",
+     "body": [
+      {
+       "t": "p",
+       "text": "None of the passes is sold as a bundle except the OP Pack, whose items are its own. The combinations below are simple sums of official prices, shown so you can compare a pair against a single pack. They are not discounts the game offers."
+      },
+      {
+       "t": "data",
+       "kind": "passBundles",
+       "headers": [
+        "Combination",
+        "Passes",
+        "Total"
+       ],
+       "caption": "Arithmetic over official pass prices, checked {passesDate}."
+      },
+      {
+       "t": "p",
+       "spacing": "mt-3",
+       "text": "Two comparisons matter. First, **2x Cash + 2x Compute costs {cashAndCompute} R$**, one Robux less than the OP Pack at {opPackPrice} R$, and the pair buys permanent cash and training multipliers while the pack buys one delivery of hardware and cash. Second, **2x Cash + VIP costs {cashAndVip} R$**; that is {vipPrice} R$ more than 2x Cash alone for +10% cash, a chat tag and a case. If your goal is income, the extra {vipPrice} R$ buys a tenth of a multiplier rather than a second one."
+      },
+      {
+       "t": "p",
+       "text": "A cash-constrained plan that still covers the three common bottlenecks is **2x Cash + 2x Compute + Express Delivery at {cashComputeExpress} R$**. That leaves out VIP, the OP Pack, the Starter Pack and Third Contract Slot. It is not a recommendation for every player: the OP Pack’s hardware is the fastest way to a named high-end card if hardware is your wall, and a player who orders constantly gets more from Express Delivery than from a multiplier."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "free-path",
+     "title": "What happens if you do not buy anything",
+     "body": [
+      {
+       "t": "p",
+       "text": "The game is free to enter, and the official listing describes the full path — garage, loft, warehouse, desert data center, tests and Top models board — without naming a single pass as a requirement. Nothing in the eight pass records says a building, a test or a generation is locked behind a purchase."
+      },
+      {
+       "t": "p",
+       "text": "Free play also has its own boosts. Seven community-reported codes on the [Codes](/codes) page include timed 2x cash and 2x training effects, two GPU Crates and a cosmetic; those are short versions of what the permanent passes sell. The free route is slower, not closed."
+      },
+      {
+       "t": "p",
+       "text": "What a pass cannot fix: a computer that is not fully built, a cable that is not plugged in, or a room that is overheating. The listing’s own warnings apply whether or not you own 2x Compute. Read [PC Parts](/pc-parts) before spending on speed."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "terms",
+     "title": "Expiry, one-time wording and where to re-confirm the price",
+     "body": [
+      {
+       "t": "p",
+       "text": "The records use two duration words. **Forever** appears on 2x Cash, 2x Compute and Third Contract Slot. **One time only** appears on the OP Pack; the Starter Pack record is masked, so its repeatability cannot be read there. No pass record prints an expiry date, a refund window or a sale end date."
+      },
+      {
+       "t": "p",
+       "text": "Prices are live Robux prices returned by the public pass API on {passesDate}. They can change in the shop at any time, and a pass can be taken off sale: Borealis PC is the current example. Re-confirm the price on the in-game shop screen or the Roblox checkout page before you confirm a purchase. This page will not promise a price it cannot hold."
+      },
+      {
+       "t": "p",
+       "text": "Roblox handles the payment, the account and any refund request. This guide does not sell passes and cannot process, reverse or restore a purchase. See [Contact](/contact) for where account and purchase help actually goes."
+      },
+      {
+       "t": "links",
+       "spacing": "mt-4",
+       "items": [
+        {
+         "label": "Build an AI on Roblox",
+         "href": "{playUrl}",
+         "body": "The live shop and checkout live here; prices can change between checks."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "goals",
+     "title": "Which pass first, by goal",
+     "body": [
+      {
+       "t": "matrix",
+       "headers": [
+        "Your goal",
+        "Pass to consider",
+        "Why the record supports it"
+       ],
+       "rows": [
+        [
+         "More cash from the models you already have",
+         "2x Cash — {doubleCashPrice} R$",
+         "Its text doubles everything the models earn, forever."
+        ],
+        [
+         "Wait less for each generation",
+         "2x Compute — {doubleComputePrice} R$",
+         "Its text makes models train twice as fast, forever."
+        ],
+        [
+         "Stop waiting on part deliveries",
+         "Express Delivery — {expressPrice} R$",
+         "Its text lands every order at your door right away."
+        ],
+        [
+         "Jump straight to named high-end parts",
+         "OP Pack — {opPackPrice} R$",
+         "Lists a Varro Halo 160, two Varro Apex 40s, Aurora case, Hearth 1600, two Tally 32 GB and $30,000."
+        ],
+        [
+         "A chat tag and the Aurora case",
+         "VIP — {vipPrice} R$",
+         "Adds +10% cash, the tag and the case, but not a doubling."
+        ],
+        [
+         "Run three contracts at once",
+         "Third Contract Slot — {contractPrice} R$",
+         "Its text raises simultaneous contracts to three, forever."
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "spacing": "mt-3",
+       "text": "The planner above prices any mix of these. If a pass is not in the table because it is masked or off sale, the planner leaves it out: only the seven on-sale passes with readable prices are selectable."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "starter-and-borealis",
+     "title": "The two records that need a caveat",
+     "body": [
+      {
+       "t": "p",
+       "text": "**Starter Pack** is on sale at {starterPrice} R$, created on 25 November 2026. Its public description is a run of # characters — the API returned that string at the check — so this page can state the name, price and dates but not the contents. Community tables say only that the shop text is masked. Buy it only after the in-game shop shows you what it contains."
+      },
+      {
+       "t": "p",
+       "text": "**Borealis PC** is a pass record created on 8 December 2026 and last updated the same day, with a complete description and no price; the API marks it not for sale. It is a liquid-cooled tower with two Varro Halos, a printed 320 TF and a claimed 10 degrees cooler than the room. Because it is not purchasable, it is shown for completeness and excluded from the planner’s total."
+      }
+     ]
+    },
+    {
+     "t": "faq",
+     "id": "faq",
+     "title": "Build an AI passes: common questions",
+     "items": [
+      {
+       "q": "How many game passes does Build an AI have?",
+       "a": "Eight pass records exist at the 23 December 2026 check. Seven are on sale and one, Borealis PC, is not for sale."
+      },
+      {
+       "q": "What is the best Build an AI pass to buy first?",
+       "a": "The records support 2x Cash if you already finish generations and want more income, or 2x Compute if waiting for training is your bottleneck. Neither is a starter computer; the free loop has to work first."
+      },
+      {
+       "q": "How much do all Build an AI passes cost?",
+       "a": "The seven on-sale passes total 1,743 R$ at the 23 December 2026 prices. Borealis PC has no price because it is not on sale."
+      },
+      {
+       "q": "Does VIP stack with 2x Cash?",
+       "a": "The VIP record says +10% cash and the 2x Cash record says everything is doubled. No official stacking formula is published, so the combined effect cannot be stated as a single multiplier from these records."
+      },
+      {
+       "q": "Is the Starter Pack worth it?",
+       "a": "The public record masks its description with # characters, so its contents are unknown here. Check the in-game shop before buying; the price is 99 R$."
+      }
+     ]
+    },
+    {
+     "t": "afterNext",
+     "items": [
+      {
+       "href": "/ai-training",
+       "label": "AI Training",
+       "body": "How 2x Cash and 2x Compute act on the loop."
+      },
+      {
+       "href": "/codes",
+       "label": "Codes",
+       "body": "Free timed versions of the same multipliers."
+      }
+     ]
+    }
+   ]
+  },
+  "/pc-parts": {
+   "meta": {
+    "title": "Build an AI PC Parts: Cards, Chips, Fans, Power and Named Hardware",
+    "description": "The parts Build an AI names, from cards, chips, fans and power to the Varro Halo 160, Stanza Aurora and Hearth 1600, with build order and cable checks."
+   },
+   "h1": "Build an AI PC Parts",
+   "blocks": [
+    {
+     "t": "hero",
+     "kicker": "Hardware · checked {checkedDate}",
+     "lead": "The official listing names four component groups — cards, chips, fans and power — and the paid pass records add named models: Varro Halo 160, Varro Apex 40, Stanza Aurora, Hearth 1600, Tally 32 GB and the Stanza Borealis tower. This page collects every part the records actually name, the order the listing fits them in, and the cable and power checks that decide whether a rig runs.",
+     "aside": [
+      {
+       "t": "checked",
+       "text": "Listing and pass records checked {checkedDate}; community build notes checked {factsDate}."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "named",
+     "title": "Every part the records name",
+     "body": [
+      {
+       "t": "p",
+       "text": "There are two tiers of evidence here. The listing names four generic groups with no model names. The pass records name specific models but only as contents of a pack or a tower. Nothing in the official records gives a part’s standalone price, wattage, clock speed or benchmark."
+      },
+      {
+       "t": "data",
+       "kind": "namedParts",
+       "headers": [
+        "Part",
+        "Kind",
+        "Named in",
+        "What the record says"
+       ],
+       "caption": "Parts named in the official listing and pass records, checked {checkedDate}."
+      },
+      {
+       "t": "p",
+       "spacing": "mt-3",
+       "muted": true,
+       "text": "The numbered names are model names, not measurements printed as such. The one explicit performance figure in the records is the Borealis PC’s “320 TF” for two Varro Halos and its claim of running 10 degrees cooler than the room."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "build-order",
+     "title": "The build order",
+     "body": [
+      {
+       "t": "p",
+       "text": "The official listing gives the sequence at group level: carry the boxes in, fit cards, chips, fans and power, then plug in every cable. Community beginner guides checked on {factsDate} describe a finer order inside the case. The finer steps are marked community-reported; the group order is official."
+      },
+      {
+       "t": "steps",
+       "items": [
+        "**Carry the boxes to the build (official).** The listing makes carrying boxes part of the loop, so a delivery is not finished until the parts are inside.",
+        "**Seat the chip, then its cooler (community).** Community guides put the processor first and the cooler on top of it, because the cooler cannot seat after the fan stack is in the way.",
+        "**Fit memory and storage (community).** Tally 32 GB is the only memory name in the records, and it appears only in the OP Pack. Community guides describe memory and a drive as separate steps.",
+        "**Fit the graphics card (official group: cards).** The card is the part the pass records name most often: Varro Halo 160 and Varro Apex 40.",
+        "**Fit the power unit (official group: power).** Hearth 1600 is the named unit in the OP Pack. The record prints no wattage sentence for it.",
+        "**Fill the fan slots (official group: fans).** Fans address the room-heat warning; community cooling guides say empty fan slots are the first thing to fill.",
+        "**Plug in every cable (official).** Both a power lead and a network lead, according to community beginner guides, before the machine will train.",
+        "**Boot and watch the first generation (official).** The AI learns on screen; a build that powers on but does not train usually has a cable or a heat problem."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "power",
+     "title": "Power, breakers and room heat",
+     "body": [
+      {
+       "t": "p",
+       "text": "The listing pairs “plug in every cable” with two warnings: do not trip the breaker and do not let the room overheat. Those are the only physical limits the official record states. It prints no wattage for the garage, no temperature and no part draw."
+      },
+      {
+       "t": "p",
+       "text": "Community guides read on {factsDate} go further: they describe the starting garage as **two 1,800 W circuits**, with the breaker tripping when one circuit is overloaded, and a room that sheds a fixed amount of heat before training slows. Those figures are widely repeated but they are not in the official listing, so treat them as a community reading to verify on your own wall panel and thermometer."
+      },
+      {
+       "t": "features",
+       "items": [
+        "**Spread the load.** Community guides say to put heavy machines on different circuits rather than stacking everything on one wall outlet or power strip.",
+        "**Check the power unit against the parts.** Community guides report a “power supply too small” failure when the installed unit cannot cover the build; the listing only names “power” among the parts.",
+        "**Watch the room, not just the case.** The listing warns about the room overheating. Community cooling guides say a hot room slows training, so case fans alone may not be enough.",
+        "**Open the room up.** Community guides name an open garage door or balcony, room cooling and later liquid cooling as the heat fixes. The Borealis PC record is the only official mention of liquid cooling, and that tower is not on sale.",
+        "**Reset after a trip.** Community guides say to unplug some load from the tripped circuit first, then reset the breaker at the panel; resetting into the same overload trips it again."
+       ]
+      },
+      {
+       "t": "checked",
+       "text": "Community power and heat notes checked {factsDate}."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "cables",
+     "title": "The cable checklist",
+     "body": [
+      {
+       "t": "p",
+       "text": "The listing says “every cable”, and community guides reduce that to two connections per machine before it can train. Use this list before you add another rig."
+      },
+      {
+       "t": "features",
+       "items": [
+        "**Power lead: tower to a live wall outlet.** Community guides describe a black power cable; the listing warns about the breaker it feeds.",
+        "**Network lead: tower to the router or a switch.** Community guides describe a blue network lead; without it the machine is not on the network and does not contribute.",
+        "**Both ends seated.** Community failure reports name a loose cord as a reason a finished tower will not start.",
+        "**Circuit headroom.** Check the circuit before adding a second machine; community guides put both the circuit rating and the breaker reset at the panel.",
+        "**Power supply capacity.** Check the installed unit against the parts, especially after adding a card; community guides report a “power supply too small” error.",
+        "**Case fans fitted.** A build with empty fan slots is the first candidate when the room runs hot; the listing names fans among the parts you fit."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "packs",
+     "title": "Named parts inside the packs",
+     "body": [
+      {
+       "t": "p",
+       "text": "The OP Pack is the only record that lists a set of parts together. Its text is exact: the shop-only Varro Halo 160, two Varro Apex 40s, the Stanza Aurora case, a Hearth 1600, two Tally 32 GB and $30,000, delivered to your door, one time only. VIP includes the Stanza Aurora case on its own. The Borealis PC is a finished tower, not a kit."
+      },
+      {
+       "t": "matrix",
+       "headers": [
+        "Item",
+        "OP Pack",
+        "VIP",
+        "Borealis PC"
+       ],
+       "rows": [
+        [
+         "Varro Halo 160",
+         "One",
+         "No",
+         "Two"
+        ],
+        [
+         "Varro Apex 40",
+         "Two",
+         "No",
+         "No"
+        ],
+        [
+         "Stanza Aurora case",
+         "One",
+         "One",
+         "No"
+        ],
+        [
+         "Hearth 1600",
+         "One",
+         "No",
+         "No"
+        ],
+        [
+         "Tally 32 GB",
+         "Two",
+         "No",
+         "No"
+        ],
+        [
+         "$30,000 cash",
+         "Yes",
+         "No",
+         "No"
+        ],
+        [
+         "Stanza Borealis tower",
+         "No",
+         "No",
+         "Built and ready"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "spacing": "mt-3",
+       "text": "The OP Pack record names no processor, motherboard or drive, and it does not say the pieces are pre-assembled; it says they are delivered to your door. A player who buys it still has to fit the parts, which is why the build order above still applies."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "silent",
+     "title": "What the records do not say about parts",
+     "body": [
+      {
+       "t": "p",
+       "text": "This is the shortest honest list of gaps: they matter because a build guide that fills them with guessed specs will send a player to the wrong purchase."
+      },
+      {
+       "t": "features",
+       "items": [
+        "**No standalone part prices.** The only prices are for passes and packs. A Hearth 1600 or Varro Halo 160 has no printed shop price outside the OP Pack or the off-sale Borealis.",
+        "**No wattage for the named units.** Hearth 1600 and Hearth 300 appear as names; no record sentence states their output. Community guides infer wattage from the names, which is not the same as a published spec.",
+        "**No performance for Varro Apex 40.** The Borealis record prints 320 TF for two Varro Halos; the Apex 40 has no printed TF figure anywhere.",
+        "**No chip or storage names.** The listing says chips; no pass names a chip, a motherboard or a drive.",
+        "**No drop odds for GPU Crates.** The codes page lists two GPU Crate rewards; no record prints the card pool or the odds.",
+        "**No overclocking data.** The code name OVERCLOCK is a timed training boost according to the community tables; no official record describes an overclock mechanic for parts."
+       ]
+      },
+      {
+       "t": "p",
+       "text": "Where a number is missing, this page leaves it missing. The [Game Passes](/game-passes) page has the exact pack text and the planner; the [AI Training](/ai-training) page explains why power and heat matter to income."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "community",
+     "title": "Player reports on builds, power and heat",
+     "body": [
+      {
+       "t": "p",
+       "text": "These are the dated community findings this page relies on, each marked Community-reported and each tied to a check date. They are observations and guides, not developer statements."
+      },
+      {
+       "t": "data",
+       "kind": "playerReports",
+       "include": [
+        "Power",
+        "Heat",
+        "Cables"
+       ],
+       "headers": [
+        "Topic",
+        "What players report",
+        "Basis"
+       ],
+       "caption": "Community-reported build notes, checked {factsDate}."
+      }
+     ]
+    },
+    {
+     "t": "faq",
+     "id": "faq",
+     "title": "Build an AI PC parts: common questions",
+     "items": [
+      {
+       "q": "What parts do you need in Build an AI?",
+       "a": "The official listing names cards, chips, fans and power as the groups you fit by hand. You also plug in every cable. Pass records name specific models: Varro Halo 160, Varro Apex 40, Stanza Aurora, Hearth 1600, Tally 32 GB and Stanza Borealis."
+      },
+      {
+       "q": "How many watts does the garage have?",
+       "a": "The official listing does not print a wattage. Community guides describe the starting garage as two 1,800 W circuits; treat that as a community reading to check on your wall panel."
+      },
+      {
+       "q": "Why does my Build an AI computer not start?",
+       "a": "Community guides point to a missing power lead, a missing network lead, a loose cord or a power supply too small for the parts. The official listing says to plug in every cable and warns about the breaker."
+      },
+      {
+       "q": "What is in the OP Pack?",
+       "a": "The official description lists the shop-only Varro Halo 160, two Varro Apex 40s, the Stanza Aurora case, a Hearth 1600, two Tally 32 GB and $30,000, delivered to your door, one time only."
+      }
+     ]
+    },
+    {
+     "t": "afterNext",
+     "items": [
+      {
+       "href": "/game-passes",
+       "label": "Game Passes",
+       "body": "Price the OP Pack and the other seven passes."
+      },
+      {
+       "href": "/ai-training",
+       "label": "AI Training",
+       "body": "Why the build's power and heat feed income."
+      }
+     ]
+    }
+   ]
+  },
+  "/ai-training": {
+   "meta": {
+    "title": "Build an AI Training: Generations, Tests, S Grade and Top Models",
+    "description": "How AI training works in Build an AI, what the test grade and Top models board mean, and which passes change training speed or cash."
+   },
+   "h1": "Build an AI Training",
+   "blocks": [
+    {
+     "t": "hero",
+     "kicker": "Progress · checked {checkedDate}",
+     "lead": "The official listing describes training in one line and rewards it in three: the AI learns on screen generation after generation, the models earn cash, tests give a grade up to S and the Top models board ranks the results. This page separates what the records actually publish about that loop from what community players have measured.",
+     "aside": [
+      {
+       "t": "checked",
+       "text": "Listing and pass records checked {checkedDate}; community reports checked {factsDate}."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "loop",
+     "title": "How a generation moves through the game",
+     "body": [
+      {
+       "t": "p",
+       "text": "A generation is the unit the listing names. The AI learns “generation after generation” on the screen, and a finished model is what earns cash. The listing does not say how many generations exist, how long one takes or how cash is calculated, so the sequence below stops at the facts."
+      },
+      {
+       "t": "steps",
+       "items": [
+        "**A working computer starts the work.** The listing ties training to a plugged-in machine it has just described; a broken build has nothing to train on.",
+        "**The model trains on screen.** The listing says you watch it learn generation after generation. The progress display is part of the game loop, not a hidden timer.",
+        "**A generation finishes and earns cash.** “Earn cash from it” is the listing’s phrase; the pass records say the cash comes from what the models earn.",
+        "**The model sits a test.** The listing names tests and an S grade. No test schedule, pass mark or grade list is published.",
+        "**The result reaches the Top models board.** The board is named as a place to climb, with no formula or reset window given.",
+        "**The money buys the next step.** Parts, machines and building moves are the sinks the listing describes; [Game Passes](/game-passes) and [PC Parts](/pc-parts) cover the paid and free versions."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "levers",
+     "title": "Every lever the official records give you",
+     "body": [
+      {
+       "t": "p",
+       "text": "Three pass descriptions act directly on training or its payout. A fourth, VIP, adds a small cash percentage. The rest of the eight records act on hardware, delivery or contracts, not on the model."
+      },
+      {
+       "t": "matrix",
+       "headers": [
+        "Lever",
+        "Official text",
+        "Price",
+        "Acts on"
+       ],
+       "rows": [
+        [
+         "2x Compute",
+         "Your models train twice as fast. Forever.",
+         "{doubleComputePrice} R$",
+         "Training time per generation"
+        ],
+        [
+         "2x Cash",
+         "Everything your models earn, doubled. Forever.",
+         "{doubleCashPrice} R$",
+         "Cash per finished generation"
+        ],
+        [
+         "VIP",
+         "+10% cash, a VIP chat tag and the Stanza Aurora case.",
+         "{vipPrice} R$",
+         "Cash, plus a case and a tag"
+        ],
+        [
+         "OP Pack",
+         "Delivered parts and $30,000, one time only.",
+         "{opPackPrice} R$",
+         "Hardware and a starting cash sum"
+        ],
+        [
+         "Express Delivery",
+         "Every order lands at your door right away.",
+         "{expressPrice} R$",
+         "Delivery wait, not training"
+        ],
+        [
+         "Third Contract Slot",
+         "Run three contracts at once. Forever.",
+         "{contractPrice} R$",
+         "Contract count, not the model"
+        ],
+        [
+         "Codes: SANDSTORM, OVERCLOCK",
+         "2x Training for 15 or 10 minutes (community-reported).",
+         "Free string",
+         "A short training window"
+        ],
+        [
+         "Codes: DESERT, GARAGE",
+         "2x Cash for 15 or 10 minutes (community-reported).",
+         "Free string",
+         "A short cash window"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "spacing": "mt-3",
+       "muted": true,
+       "text": "Code rows are community-reported; pass rows come from official pass descriptions. No record publishes a stacking formula, so the table does not add several multipliers into a single number."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "tests",
+     "title": "Tests, the S grade and the Top models board",
+     "body": [
+      {
+       "t": "p",
+       "text": "These three words carry the most competitive weight in the listing and the least published detail. Here is exactly what is known and what is not."
+      },
+      {
+       "t": "features",
+       "items": [
+        "**S grade is the target.** The listing says “Ace its tests for an S grade”. It does not name the other grades, so any A–F ladder would be invented.",
+        "**Tests exist, but no schedule is printed.** The listing does not say whether a test is automatic at the end of a generation, a button, or a timed event.",
+        "**No score threshold is published.** Nothing in the listing, game record or pass records gives the score that earns an S.",
+        "**The Top models board is named, not specified.** The listing says climb it; it prints no entry count, ranking formula, region split or reset.",
+        "**Passes do not mention grades.** 2x Compute changes training speed and 2x Cash changes earnings; neither pass text claims to raise a grade. A faster model may test more often, but that is an inference, not a printed rule.",
+        "**The board does not appear in the pass text either.** No pass advertises a board placement or an S-grade shortcut."
+       ]
+      },
+      {
+       "t": "p",
+       "text": "What a player can act on: finish generations, run tests when offered, and change one thing at a time when a result disappoints. The community reports below point at heat and power as the usual reasons a run stalls; they do not publish grade cut-offs."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "cash",
+     "title": "Cash, training time and the order to buy multipliers",
+     "body": [
+      {
+       "t": "p",
+       "text": "**2x Compute** and **2x Cash** act on two different sides of the same loop. **2x Compute** halves the time a generation takes, so a fixed session finishes more generations. **2x Cash** doubles what each finished generation pays. Neither is strictly better; the right one is whichever end is holding you back."
+      },
+      {
+       "t": "p",
+       "text": "If you can already afford parts and your sessions end while a generation is still training, Compute addresses the wait. If generations finish quickly but the next part is out of reach, Cash addresses the price. If both are true, the pair costs {cashAndCompute} R$, one Robux less than the OP Pack at {opPackPrice} R$ and a very different purchase: the pair is permanent speed and income, the pack is one delivery of hardware and $30,000."
+      },
+      {
+       "t": "p",
+       "text": "VIP is the odd one out. At {vipPrice} R$ it adds +10% cash, a chat tag and the Stanza Aurora case, but the record does not print a training effect. Compared with 2x Cash at {doubleCashPrice} R$, it costs {vipPrice} R$ more for a tenth of the cash multiplier plus cosmetics, so it is a later buy for a player whose income is already running."
+      },
+      {
+       "t": "p",
+       "text": "The free versions are the timed code boosts: SANDSTORM and OVERCLOCK for training, DESERT and GARAGE for cash, 10 or 15 minutes each according to the community tables. They are samples of the same levers, not replacements for a permanent pass. Start them while a generation is actually running."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "bottlenecks",
+     "title": "What community players report as bottlenecks",
+     "body": [
+      {
+       "t": "p",
+       "text": "Community guides and comment threads checked on {factsDate} name heat, power and a production ceiling as the common places a training setup stops improving. None of these is an official rule; each is a dated player report."
+      },
+      {
+       "t": "data",
+       "kind": "playerReports",
+       "include": [
+        "Heat",
+        "Power",
+        "Server output"
+       ],
+       "headers": [
+        "Topic",
+        "What players report",
+        "Basis"
+       ],
+       "caption": "Community-reported training bottlenecks, checked {factsDate}."
+      },
+      {
+       "t": "p",
+       "spacing": "mt-3",
+       "text": "The server-output row is a question, not a finding: a viewer of a 22 December 2026 walkthrough asked why several servers stalled near 105,000 per minute and received no public answer. It is recorded because it tells you what to watch for, not because 105,000 is a confirmed cap."
+      },
+      {
+       "t": "p",
+       "text": "The heat and power reports line up with the listing’s own two warnings. A hot room slowing training turns a cooling upgrade into a training-speed upgrade, which is why [PC Parts](/pc-parts) sits next to this page in the progression."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "session",
+     "title": "A training session that does not waste boosts",
+     "body": [
+      {
+       "t": "p",
+       "text": "Timed boosts are the easiest thing to waste. The sequence below keeps the paid and free boosts pointed at work that is actually happening."
+      },
+      {
+       "t": "steps",
+       "items": [
+        "**Check the rig is training.** Power lead in, network lead in, room temperature stable. A stopped machine burns a 15-minute boost for nothing.",
+        "**Start a generation, then redeem a training code.** SANDSTORM or OVERCLOCK, if you have not used it, should overlap with active training rather than a menu screen.",
+        "**Hold the cash codes for a finish.** DESERT or GARAGE multiplies earnings; redeem them when generation payouts are about to land, not while the model is idle.",
+        "**Test when the prompt appears.** Change one part, fan or cable at a time if the grade is short of S; the records give no threshold to aim at numerically.",
+        "**Let the session settle before buying.** If the bottleneck was heat or a missing network lead, a 2x pass would not have fixed it. Buy a multiplier once the free loop is stable."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "faq",
+     "id": "faq",
+     "title": "Build an AI training: common questions",
+     "items": [
+      {
+       "q": "How do you train the AI in Build an AI?",
+       "a": "Build and boot a working computer, then start training in the game. The listing says the AI learns on screen generation after generation and earns cash from it."
+      },
+      {
+       "q": "What does 2x Compute do?",
+       "a": "The official pass text says your models train twice as fast, forever. It costs 299 R$ and does not say it doubles cash."
+      },
+      {
+       "q": "How do you get an S grade?",
+       "a": "The listing names the S grade as the test target but publishes no score threshold or grade list. Run the tests and change one variable at a time."
+      },
+      {
+       "q": "Is there a best model in Build an AI?",
+       "a": "The listing names a Top models board but publishes no ranking formula or entry list. No specific model name is published as best."
+      }
+     ]
+    },
+    {
+     "t": "afterNext",
+     "items": [
+      {
+       "href": "/pc-parts",
+       "label": "PC Parts",
+       "body": "Fix the build before buying speed."
+      },
+      {
+       "href": "/game-passes",
+       "label": "Game Passes",
+       "body": "Compare 2x Compute and 2x Cash in the planner."
+      }
+     ]
+    }
+   ]
+  },
+  "/data-center": {
+   "meta": {
+    "title": "Build an AI Data Center: Garage to Loft, Warehouse and Desert Land",
+    "description": "The Build an AI expansion path from the garage to the city loft, brick warehouse and desert data center, with official text and dated community walkthroughs."
+   },
+   "h1": "Build an AI Data Center",
+   "blocks": [
+    {
+     "t": "hero",
+     "kicker": "Expansion · checked {checkedDate}",
+     "lead": "Build an AI grows in four named places: a garage, a city loft, a brick warehouse full of server racks and a new desert plot where an architect and a crew build the biggest data center yet. The official listing names the sequence but prints no prices, sizes or unlock conditions. This page separates the official text from dated community walkthroughs.",
+     "aside": [
+      {
+       "t": "checked",
+       "text": "Official listing checked {gamesDate}; community walkthroughs checked {factsDate}."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "stages",
+     "title": "The four stages, in the listing's own words",
+     "body": [
+      {
+       "t": "p",
+       "text": "Each stage is a move, not a menu tab. The listing describes a progression of buildings and ends with a plot bought in the desert. The table keeps the official wording beside a community note so the source of each claim is visible."
+      },
+      {
+       "t": "data",
+       "kind": "locations",
+       "headers": [
+        "Stage",
+        "Official text",
+        "Community note"
+       ],
+       "caption": "Build an AI locations, official text checked {gamesDate}."
+      },
+      {
+       "t": "p",
+       "spacing": "mt-3",
+       "muted": true,
+       "text": "The stage numbers are this guide's ordering of the listing's sentences, not in-game level numbers. The listing prints no level requirement for any stage."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "desert",
+     "title": "The desert data center",
+     "body": [
+      {
+       "t": "p",
+       "text": "The newest listing line is the only one marked **NEW**: “buy land out in the desert, hire an architect and a crew builds your biggest data center yet!” It is the largest scale the listing names and the only stage with a named helper — an architect and a crew — rather than parts you fit yourself."
+      },
+      {
+       "t": "p",
+       "text": "The listing says **buy land** but prints no price. It says the result is the biggest data center yet but prints no rack count, floor area or generation target. Community guides and videos published on 21–23 December 2026 show desert and data-center builds; their figures are their own and are not repeated here as official values."
+      },
+      {
+       "t": "features",
+       "items": [
+        "**What is official:** the land is bought, an architect and a crew are hired, the crew builds, the result is a data center and the listing calls it the biggest yet.",
+        "**What is not published:** land price, unlock condition, build time, rack count, power draw and cooling requirement.",
+        "**What community coverage shows:** data-center builds were being published as video walkthroughs on 21 December 2026; one with 33,670 views at check is titled as a Roblox data-centre build.",
+        "**What to check in game:** the plot price, the architect's quote and whether the land purchase needs a prior stage finished. None of those can be confirmed from the listing."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "moves",
+     "title": "What changes at each move",
+     "body": [
+      {
+       "t": "p",
+       "text": "The listing only says you move. Community walkthroughs describe what the next building adds, and these reports are the only source for the practical differences."
+      },
+      {
+       "t": "features",
+       "items": [
+        "**Garage → city loft.** The listing calls the second stage a city loft. A community walkthrough published on 22 December 2026 titles itself a full guide to building the apartment and treats it as a harder layout than the garage.",
+        "**City loft → brick warehouse.** The listing specifies server racks in the warehouse. Two community walkthroughs published on 22 December 2026 cover a “small warehouse” setup and server layout; one shows a session earning 10M per minute, a creator's measured figure rather than an official rate.",
+        "**Warehouse → desert data center.** The listing adds the architect and crew. Community videos on 21–23 December 2026 show data-center builds; none of the official records prints a cost.",
+        "**What does not change.** The core loop stays the same at every stage: parts, cables, power, heat, training, tests. The scale changes; the official listing never says a stage removes the breaker or heat limits."
+       ]
+      },
+      {
+       "t": "p",
+       "text": "A practical reading: a player who has not stabilised the garage loop will not gain from a bigger building. Fix power and cooling first, then move. The [PC Parts](/pc-parts) page lists the parts the records name; [AI Training](/ai-training) covers the income side."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "prepare",
+     "title": "Before you buy the next building",
+     "body": [
+      {
+       "t": "p",
+       "text": "No official checklist exists, so this one is assembled from the listing's stated limits and the community reports. It is advice, not a game rule."
+      },
+      {
+       "t": "steps",
+       "items": [
+        "**Confirm the garage earns without you standing over it.** If a generation only finishes while you watch, a larger space will not fix that.",
+        "**Check the circuit and the room.** Community guides treat power and heat as the two limits that scale with machine count; a bigger building with the same limits is just a bigger problem.",
+        "**Have the next machine's parts ready.** The listing's loop is order, carry, fit, cable, train. A move that lands before the parts is a move you cannot use.",
+        "**Read the price in game before confirming.** The listing prints no price for any move, including the desert land.",
+        "**Do not sell the old setup on a rumour.** No official record describes a resale value or a refund for a building move."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "videos",
+     "title": "Dated community walkthroughs",
+     "body": [
+      {
+       "t": "p",
+       "text": "These are public video results checked on {factsDate}. Titles and view counts are the creator's, recorded at the check; they are coverage leads, not official mechanics. No creator footage is republished on this site."
+      },
+      {
+       "t": "data",
+       "kind": "communityVideos",
+       "include": [
+        "Small warehouse",
+        "Apartment / loft",
+        "Data centre",
+        "Cooling and heat"
+       ],
+       "headers": [
+        "Topic",
+        "Video",
+        "Channel",
+        "Published (UTC)",
+        "Views at check"
+       ],
+       "caption": "Community walkthroughs, checked {factsDate}."
+      },
+      {
+       "t": "links",
+       "spacing": "mt-4",
+       "items": [
+        {
+         "label": "Building an AI data centre in Roblox",
+         "href": "https://www.youtube.com/watch?v=x-IEvL9yXx4",
+         "body": "33,670 views at check, published 21 December 2026."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "scale",
+     "title": "How to think about scale without invented numbers",
+     "body": [
+      {
+       "t": "p",
+       "text": "The listing ends at “biggest data center yet” and stops. Community guides fill the gap with rack counts, income rates and cooling schemes, but those figures move with each creator's build and none of them is in the official record. The useful question is not “how many racks” but “which limit binds next”."
+      },
+      {
+       "t": "features",
+       "items": [
+        "**If the breaker trips:** more machines will not help until the circuits do. Community guides describe spreading load and adding circuits as the fixes.",
+        "**If the room overheats:** more machines add heat. Community guides describe fans, ventilation and cooling as the next spend.",
+        "**If training is slow:** the official 2x Compute pass and the timed training codes act on this; a bigger room does not.",
+        "**If parts are the bottleneck:** delivery time and cash are the limits; Express Delivery and 2x Cash are the official levers.",
+        "**If contracts are the bottleneck:** the Third Contract Slot pass raises the simultaneous count to three, per its official text."
+       ]
+      },
+      {
+       "t": "p",
+       "text": "That order is the same at every stage: the binding limit decides the next buy. It is why a data-center page should send you back to power, cooling and training rather than promise a number the records do not carry."
+      }
+     ]
+    },
+    {
+     "t": "faq",
+     "id": "faq",
+     "title": "Build an AI data center: common questions",
+     "items": [
+      {
+       "q": "How many locations are in Build an AI?",
+       "a": "The listing names four: a garage, a city loft, a brick warehouse full of server racks and a desert plot for a data center. No other location is named in the official records."
+      },
+      {
+       "q": "How much does the desert land cost?",
+       "a": "The official listing says to buy land in the desert but prints no price. No price is published in the game record or pass records at the 23 December 2026 check."
+      },
+      {
+       "q": "What is the new Build an AI update?",
+       "a": "The newest listing line adds the desert: buy land, hire an architect and a crew builds your biggest data center yet. The game record was last updated on 23 December 2026."
+      },
+      {
+       "q": "How do you move to the city loft?",
+       "a": "The listing names the move from garage to city loft without a price or condition. Community walkthroughs published on 22 December 2026 cover the apartment build; treat their advice as community-reported."
+      }
+     ]
+    },
+    {
+     "t": "afterNext",
+     "items": [
+      {
+       "href": "/updates",
+       "label": "Updates",
+       "body": "The dated record stamps behind the desert line."
+      },
+      {
+       "href": "/game-passes",
+       "label": "Game Passes",
+       "body": "The passes that act on power, speed and contracts."
+      }
+     ]
+    }
+   ]
+  },
+  "/updates": {
+   "meta": {
+    "title": "Build an AI Update Timeline: Record Stamps and December Changes",
+    "description": "The Build an AI record timeline from the 14 November 2026 creation to the 23 December 2026 update, with pass batches and dated community coverage."
+   },
+   "h1": "Build an AI Update Timeline",
+   "blocks": [
+    {
+     "t": "hero",
+     "kicker": "Record timeline · checked {checkedDate}",
+     "lead": "This is a timeline of dated stamps in the official records — not a patch-note log, which the game does not publish. It covers the game record created on {gameCreated} and last updated on {gameUpdated}, the eight pass records, the creator group’s tier change and the community coverage published around the December changes.",
+     "aside": [
+      {
+       "t": "checked",
+       "text": "Game, group and pass records checked {checkedDate}."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "what-stamps-mean",
+     "title": "What a record stamp can and cannot prove",
+     "body": [
+      {
+       "t": "p",
+       "text": "The Roblox API returns three kinds of dates for this game: a game record created and updated time, a pass record created and updated time, and a group tier update. None of them is a changelog. An updated stamp proves the public record changed, not what changed; a created stamp dates the record, not the moment a feature went on sale."
+      },
+      {
+       "t": "p",
+       "text": "This page therefore labels each row with the record it came from and keeps the wording factual. The one place a live change is visible is the listing text itself, and it is quoted rather than summarised."
+      },
+      {
+       "t": "features",
+       "items": [
+        "**Record created:** the earliest public row for the game, 14 November 2026, at {gameCreatedStamp}.",
+        "**Record updated:** the last change to the game record, 23 December 2026, at {gameUpdatedStamp}.",
+        "**Pass created / updated:** when the pass row first appeared and when its text or price was last changed. An update to a pass row may be a description edit or a sale toggle; the API does not say which.",
+        "**Group tier updated:** a group-level status, not a game patch. The creator group moved from tier {tierPrevious} to tier {tierCurrent} on 10 December 2026.",
+        "**Community coverage:** dated videos and code tables, which show what players were discussing, not what the developer changed."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "timeline",
+     "title": "Dated stamps, newest first",
+     "body": [
+      {
+       "t": "p",
+       "text": "Every row below comes from a public record read on {checkedDate}. Dates are the UTC calendar date of the record stamp; the exact clock time is kept in the summary rows above."
+      },
+      {
+       "t": "data",
+       "kind": "timeline",
+       "headers": [
+        "Record date",
+        "Event",
+        "What the record shows"
+       ],
+       "caption": "Official Build an AI record stamps, checked {checkedDate}."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "december",
+     "title": "The December changes, in order",
+     "body": [
+      {
+       "t": "p",
+       "text": "Four dates stand out in December 2026. Read together, they show a pass row opening, a game record being edited and community coverage following."
+      },
+      {
+       "t": "steps",
+       "items": [
+        "**8 December 2026 — Borealis PC pass row created.** Its description is complete and its record was updated the same day. It is not on sale at the 23 December 2026 check, so it is a recorded but unbuyable item.",
+        "**10 December 2026 — creator group community tier updated.** The group record shows tier {tierPrevious} to tier {tierCurrent}. This is a group status, not a game change.",
+        "**14 December 2026 — Third Contract Slot pass row created.** Its text reads “Run three contracts at once. Forever.”",
+        "**19 December 2026 — Third Contract Slot record updated.** At the 23 December 2026 read it is on sale at {contractPrice} R$. The update stamp and the sale state are separate facts: the row was created five days before its last change.",
+        "**23 December 2026 — game record updated.** The listing now carries the desert data center line marked NEW. No other listing line changed at this check."
+       ]
+      },
+      {
+       "t": "p",
+       "text": "The order matters for one reason: a pass row can exist for days before it is sold. Third Contract Slot is the clear example — created on 14 December, updated on 19 December, on sale at the December 23 read. A player who read only the creation date would have called it live five days early."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "listing-change",
+     "title": "What changed in the listing text",
+     "body": [
+      {
+       "t": "p",
+       "text": "The listing now runs to six bullet lines. The first five are the loop this guide covers throughout: parts, cables and heat, training, tests and the Top models board, and the move from garage to loft to warehouse. The sixth is the addition: “NEW: buy land out in the desert, hire an architect and a crew builds your biggest data center yet!”"
+      },
+      {
+       "t": "p",
+       "text": "The listing does not attach a date to that line beyond the record’s update stamp, and the game does not publish patch notes. The honest date for the line is therefore the record update: 23 December 2026 at {gameUpdatedStamp}. The [Data Center](/data-center) page covers what the line says, and what it leaves out."
+      },
+      {
+       "t": "p",
+       "text": "The pass table changed separately. No other pass row in the eight carries a December creation date: the six original passes were all created on 25 November 2026, and Third Contract Slot and Borealis PC are the two December additions. The pass prices and texts are on [Game Passes](/game-passes)."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "coverage",
+     "title": "Community coverage, 21–23 December 2026",
+     "body": [
+      {
+       "t": "p",
+       "text": "Video coverage moved quickly around the desert line and the warehouse stage. These results were checked on {factsDate}; view counts are as recorded then and will change."
+      },
+      {
+       "t": "data",
+       "kind": "communityVideos",
+       "headers": [
+        "Topic",
+        "Video",
+        "Channel",
+        "Published (UTC)",
+        "Views at check"
+       ],
+       "caption": "Community videos checked {factsDate}."
+      },
+      {
+       "t": "p",
+       "spacing": "mt-3",
+       "text": "The coverage is thin in absolute numbers: six videos recorded here, three of them under 100 views at the check, one at 33,670. That is enough to confirm which tasks players are making guides for — small warehouse, apartment, cooling, codes and the data center — and not enough to treat any creator’s figures as a game-wide rate."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "watch",
+     "title": "What to watch on the next check",
+     "body": [
+      {
+       "t": "p",
+       "text": "A date list is only useful if it tells you what would change the page. These are the fields worth re-reading, in order of impact."
+      },
+      {
+       "t": "features",
+       "items": [
+        "**Game record updated time.** Any change after 23 December 2026 is the first signal of a new listing line.",
+        "**Listing text.** The desert line is the newest; a further line would be the next expansion.",
+        "**Borealis PC sale status.** It is the only recorded pass not for sale; a change to isForSale would put it in the planner.",
+        "**Third Contract Slot price and text.** Both were last touched on 19 December 2026.",
+        "**Starter Pack description.** It is masked today; a readable description would remove the largest caveat on the purchase page.",
+        "**Badge count.** The badges endpoint returned zero; a first badge would add a badge page."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "faq",
+     "id": "faq",
+     "title": "Build an AI updates: common questions",
+     "items": [
+      {
+       "q": "When was Build an AI released?",
+       "a": "The public game record was created on 14 November 2026. That is the creation date of the record, not a press release or a verified launch announcement."
+      },
+      {
+       "q": "When was Build an AI last updated?",
+       "a": "The game record was last updated on 23 December 2026. The listing's newest line is the desert data center."
+      },
+      {
+       "q": "Does Build an AI have patch notes?",
+       "a": "No patch-note log is published in the records read for this guide. The dates on this page are record stamps, not a changelog."
+      },
+      {
+       "q": "What changed in December 2026?",
+       "a": "Borealis PC and Third Contract Slot pass rows were created; Third Contract Slot was updated on 19 December and is on sale at 299 R$; the game record was updated on 23 December with the desert line."
+      }
+     ]
+    },
+    {
+     "t": "afterNext",
+     "items": [
+      {
+       "href": "/data-center",
+       "label": "Data Center",
+       "body": "The desert change explained."
+      },
+      {
+       "href": "/game-passes",
+       "label": "Game Passes",
+       "body": "The December pass records in full."
+      }
+     ]
+    }
+   ]
+  },
+  "/about": {
+   "meta": {
+    "title": "About This Build an AI Guide",
+    "description": "What this fan-made Build an AI guide covers, where its facts come from, how corrections are handled and who runs the site."
+   },
+   "h1": "About This Guide",
+   "blocks": [
+    {
+     "t": "hero",
+     "kicker": "About",
+     "lead": "Build an AI Guide is a fan-made, independent reference to the Roblox game Build an AI by dog go brrrrr. It is written for players who want the official mechanics, prices and record dates without the guesses, and for readers who need to tell the game apart from software advice with a similar name."
+    },
+    {
+     "t": "section",
+     "id": "what-we-cover",
+     "title": "What the guide covers",
+     "body": [
+      {
+       "t": "p",
+       "text": "This guide covers one game only: **Build an AI**, place {placeId}, universe {universeId}, published by the Roblox group dog go brrrrr (group {groupId}). It does not cover Roblox Studio’s creation tools, AI app builders, machine-learning courses or any other experience, even when the search name overlaps."
+      },
+      {
+       "t": "p",
+       "text": "The pages follow the game’s own systems. The garage-to-data-center loop and its rules live on How to Play. The parts the listing and passes name live on PC Parts. Generations, tests and the Top models board live on AI Training. The four buildings live on Data Center. The eight pass records and prices live on Game Passes, with a planner for pricing a selection. Seven community-reported codes live on Codes. Dated record stamps live on Updates."
+      },
+      {
+       "t": "p",
+       "text": "Nothing on the site is sold, gated or tied to an account. There is no login, no newsletter and no affiliate link. The only interactive tool is the pass budget planner, which runs in the browser and stores its selection locally."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "sources",
+     "title": "Where the facts come from",
+     "body": [
+      {
+       "t": "p",
+       "text": "Two kinds of source feed these pages. **Official records** are the Roblox listing description, the games API record for universe {universeId}, the public votes record, the game-pass API for the same universe and the group record for group {groupId}, all read on 23 December 2026. **Community reports** are dated public code tables and public video results read on the same day; they are used only where the official records are silent and are labelled Community-reported wherever they appear."
+      },
+      {
+       "t": "p",
+       "text": "Each volatile block carries the date it was checked. The footer repeats the site-wide check date, 23 December 2026. Prices, player counts, visit counts and pass sale states change; a figure without its date would be misleading, so the date travels with the figure."
+      },
+      {
+       "t": "p",
+       "text": "A community-reported figure is not weaker evidence because it is community; it is different evidence. The two-cable requirement and the garage circuit ratings come from player testing, not the developer. When a page prints one, it says so and tells you to confirm it in your own server. When the records are silent on a number — test thresholds, drop odds, the desert land price, the Starter Pack contents — the page says that instead of filling the gap."
+      },
+      {
+       "t": "checked",
+       "text": "Official records checked {checkedDate}; community tables checked {factsDate}."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "corrections",
+     "title": "How a correction is handled",
+     "body": [
+      {
+       "t": "p",
+       "text": "If something here looks wrong or outdated, the site has no contact form and no mailbox to receive it; that is a deliberate limit, not an oversight. Corrections are made on the next check by re-reading the same official records and dated tables, and by comparing what the page printed with what the record now returns."
+      },
+      {
+       "t": "p",
+       "text": "A useful correction names the page, the place ID and what the game showed at the time, so the next reading can test the exact claim rather than a paraphrase. Because the guide has no reporting channel, it does not promise a reply or a response time; it promises only that a claim which no longer matches the dated record will be corrected on the page that made it."
+      },
+      {
+       "t": "p",
+       "text": "The most likely corrections are predictable: a pass price changes, Third Contract Slot or Borealis PC changes sale state, a code stops working, or the listing adds a line after the desert data center. Each of those lives in a single table that can be re-read without rewriting the guide."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "identity",
+     "title": "Who runs this site",
+     "body": [
+      {
+       "t": "p",
+       "text": "Build an AI Guide is an independent, fan-made site. It is not the game’s Roblox page, not the developer’s group and not a Roblox support channel. The game name, its listing artwork and its pass descriptions belong to their owner, dog go brrrrr; the guide’s own mark, layout and writing are independent."
+      },
+      {
+       "t": "p",
+       "text": "The site is a static export. It runs no account system and keeps no reader profiles. Its only browser storage is the pass planner’s local selection. The Privacy page describes the analytics and advertising scripts actually installed, and the Contact page says where game, account and purchase issues actually go."
+      }
+     ]
+    }
+   ]
+  },
+  "/privacy": {
+   "meta": {
+    "title": "Privacy Policy",
+    "description": "What this Build an AI guide stores in your browser, which third-party script it loads and how outbound links work."
+   },
+   "h1": "Privacy Policy",
+   "blocks": [
+    {
+     "t": "hero",
+     "kicker": "Privacy",
+     "lead": "This policy describes what Build an AI Guide does with reader data. The short version: the site has no account system, no form and no reader profiles; the only local storage is the pass planner’s selection, and the only third-party script is Google’s AdSense ownership loader."
+    },
+    {
+     "t": "section",
+     "id": "stored",
+     "title": "What is stored about a reader",
+     "body": [
+      {
+       "t": "p",
+       "text": "There is **no login or account system**, no sign-up, no comment box and no contact form. The site does not ask for a name, email address, Roblox username or payment detail, and it does not create a profile of a reader."
+      },
+      {
+       "t": "p",
+       "text": "One feature stores data in your browser: the pass budget planner on Game Passes. When you tick a pass, the selection is saved in this browser’s localStorage under the key **buildanai.passPlanner.v1** so the selection survives a reload. It contains only the names of the passes you selected. It is not uploaded, not sent to a server and not readable by this site’s owner. The Reset selection button removes it, and clearing site data in your browser removes it too."
+      },
+      {
+       "t": "p",
+       "text": "The site sets no cookies of its own."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "analytics",
+     "title": "Analytics",
+     "body": [
+      {
+       "t": "p",
+       "text": "**Cloudflare Web Analytics is not enabled on this deployment.** The site is served as a static export on Cloudflare Pages, and no Cloudflare beacon script or token is configured in the build at this check. The build runs no analytics: there is no Google Analytics tag, no Meta pixel and no other measurement script."
+      },
+      {
+       "t": "p",
+       "text": "Cloudflare Pages, as the host, may process standard request data such as an IP address and user agent to deliver the page and protect the service. That processing is the host’s, not a script this site installs."
+      },
+      {
+       "t": "p",
+       "text": "If analytics is enabled later, this section will name the script and the data it sends before the change goes live. It will not describe a script the site does not load."
+      },
+      {
+       "t": "checked",
+       "text": "Deployment scripts checked {checkedDate}."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "advertising",
+     "title": "Advertising and third-party scripts",
+     "body": [
+      {
+       "t": "p",
+       "text": "The page loads one third-party script: **Google’s AdSense ownership loader**, `adsbygoogle.js`, with the site’s publisher ID in the URL and a `google-adsense-account` meta tag in the head. It is installed to verify site ownership for AdSense, not to serve ads."
+      },
+      {
+       "t": "p",
+       "text": "**The site carries no ad units and no Auto ads code of its own** at this check: no formatted ad slots, no anchor ads, no interstitial. The ownership loader may still send a request to Google when the page loads; Google’s own privacy terms govern that request. The site does not pass your planner selection or any other local value to it."
+      },
+      {
+       "t": "p",
+       "text": "No other third-party script is installed: no social embeds, no chat widget, no font CDN and no comment system. The display font is served from this site’s own files. If advertising is enabled, Google and its partners may use cookies to deliver and measure ads."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "not-collected",
+     "title": "What is not collected",
+     "body": [
+      {
+       "t": "p",
+       "text": "The site does not collect your name, email address, Roblox account, payment information, precise location or contact list. It does not use fingerprinting, cross-site tracking or affiliate cookies. It does not sell data."
+      },
+      {
+       "t": "p",
+       "text": "The pass planner has no server component, so a selection made there is never transmitted. If you follow an outbound link to Roblox, that destination has its own account and privacy rules, which this site does not control."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "outbound",
+     "title": "Outbound links",
+     "body": [
+      {
+       "t": "p",
+       "text": "Links to official Roblox destinations and to public videos open in a new tab and **leave this site**. Once a link leaves this site, the destination’s own terms and privacy policy apply. Opening a link does not send your planner selection, because the selection exists only in this browser’s local storage and is never part of a URL."
+      },
+      {
+       "t": "p",
+       "text": "This site does not use redirect pages or affiliate parameters. The link text names the destination it opens."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "effective",
+     "title": "Effective date and changes",
+     "body": [
+      {
+       "t": "p",
+       "text": "**Effective date: 23 December 2026.** This is the first published version of this policy, written for the pages.dev deployment and the scripts installed there."
+      },
+      {
+       "t": "p",
+       "text": "A material change to what is stored, which third-party scripts load or which analytics run will update this page and its effective date before or with the change. The check date in the footer moves with the rest of the site."
+      }
+     ]
+    }
+   ]
+  },
+  "/contact": {
+   "meta": {
+    "title": "Contact and Corrections",
+    "description": "How corrections are handled for this Build an AI guide, and where Roblox players go for game, account or purchase help."
+   },
+   "h1": "Contact",
+   "blocks": [
+    {
+     "t": "hero",
+     "kicker": "Contact",
+     "lead": "Build an AI Guide has **no contact form and no mailbox**. It also has no account system or support desk. This page says where game, account and purchase problems actually go, and what a useful correction about this guide would contain if you raise one elsewhere."
+    },
+    {
+     "t": "section",
+     "id": "no-channel",
+     "title": "No form and no mailbox",
+     "body": [
+      {
+       "t": "p",
+       "text": "There is no form on this site, no email address published on it and no ticket queue behind it. Nothing a reader types here is received by anyone. That is a deliberate limit: a one-person guide cannot staff a support inbox, and a fake mailbox or an invented response-time promise would be worse than saying so plainly."
+      },
+      {
+       "t": "p",
+       "text": "Because there is no channel, this page cannot promise a reply, a response time or a fix date. It also cannot help with a lost Roblox account, a missing Robux purchase or a bug in the game; those are not this guide’s to resolve."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "game-help",
+     "title": "Where game and account issues go",
+     "body": [
+      {
+       "t": "p",
+       "text": "For anything about the game itself, the official Roblox listing is the first stop: [Build an AI on Roblox]({playUrl}). For a problem with the experience, the developer group page is the official channel: [dog go brrrrr]({groupUrl}). The developer, not this guide, owns the game and its rules."
+      },
+      {
+       "t": "p",
+       "text": "For account, login, purchase or refund problems, use Roblox’s own support pages instead of this guide. This site does not sell passes, cannot process a purchase and cannot reverse or restore one. If a pass price or sale state looks different from the one printed here, the in-game shop and the Roblox checkout are the authority; the pass page carries its check date for exactly that reason."
+      },
+      {
+       "t": "p",
+       "text": "If a code fails, remember that every code on this site is community-reported: the official listing printed none at the 23 December 2026 check. A failed code is a reason to re-check the row’s status and the in-game code box, not to buy anything."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "report",
+     "title": "What a useful correction contains",
+     "body": [
+      {
+       "t": "p",
+       "text": "Corrections are handled by re-reading the dated records, not by accepting a paraphrase. A useful report names the page, the **place ID** (125668991074299 for this game) and **what the game showed** at the time \\u2014 the text on the screen, the price in the shop, the pass name, or the date a code stopped working."
+      },
+      {
+       "t": "p",
+       "text": "Include whether the observation came from the official Roblox listing, the in-game shop or a community table, because the guide treats those tiers differently. A screenshot is helpful only if it shows the relevant screen; this site does not publish reader screenshots."
+      },
+      {
+       "t": "p",
+       "text": "Because the site publishes no mailbox, there is nowhere here to send that report. If you raise it in a public thread where the guide is discussed, the same details make it actionable. The About page explains how a correction is applied once it is identified."
+      }
+     ]
+    },
+    {
+     "t": "section",
+     "id": "scope",
+     "title": "What this guide can answer",
+     "body": [
+      {
+       "t": "p",
+       "text": "The pages on this site can answer what the official records publish: the loop, the part names, the pass prices and texts, the location sequence and the dated timeline. They also show which community reports exist for the rest, marked as such."
+      },
+      {
+       "t": "p",
+       "text": "They cannot answer what the records do not contain: test score thresholds, GPU Crate odds, the desert land price, the Starter Pack contents or a generation cap. Those gaps are listed on the page that owns the subject instead of being filled with estimates. See [About](/about) for the source policy and [Privacy](/privacy) for what the site stores."
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

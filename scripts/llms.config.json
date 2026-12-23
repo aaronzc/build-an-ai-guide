@@ -1,0 +1,25 @@
+{
+  "outDir": "out",
+  "siteName": "Build an AI Guide",
+  "summary": [
+    "Independent fan guide for Build an AI on Roblox (by dog go brrrrr, place 125668991074299).",
+    "Covers the garage-to-data-center loop, PC parts, AI training, all eight pass records, seven community-reported codes and the dated December 2026 update record, checked 23 December 2026."
+  ],
+  "entries": [
+    { "section": "Home", "path": "/", "title": "Build an AI Guide", "blurb": "Dashboard: what the game is, the loop in six steps, the December changes and the official numbers." },
+    { "section": "Codes", "path": "/codes", "title": "Build an AI Codes", "blurb": "Seven community-reported codes, rewards, redemption steps and failure cases; the official listing prints none." },
+    { "section": "How to Play", "path": "/how-to-play", "title": "How to Play Build an AI", "blurb": "Background, the loop in order, the rules that limit a session and every element the listing names." },
+    { "section": "Game Passes", "path": "/game-passes", "title": "Build an AI Game Passes", "blurb": "All eight pass records, seven on sale, exact descriptions, bundle arithmetic and a browser-local planner." },
+    { "section": "PC Parts", "path": "/pc-parts", "title": "Build an AI PC Parts", "blurb": "Cards, chips, fans, power, cables and every named part from Varro Halo 160 to Stanza Borealis." },
+    { "section": "AI Training", "path": "/ai-training", "title": "Build an AI Training", "blurb": "Generations, tests, the S grade, the Top models board and the passes that change speed or cash." },
+    { "section": "Data Center", "path": "/data-center", "title": "Build an AI Data Center", "blurb": "Garage, city loft, brick warehouse and the new desert data center, with dated community walkthroughs." },
+    { "section": "Updates", "path": "/updates", "title": "Build an AI Update Timeline", "blurb": "Dated record stamps from 14 November to 23 December 2026 and the December pass changes." },
+    { "section": "About", "path": "/about", "title": "About This Guide", "blurb": "What the guide covers, where its facts come from and how corrections are handled." },
+    { "section": "Privacy", "path": "/privacy", "title": "Privacy Policy", "blurb": "What the site stores in the browser, which scripts it loads and how outbound links work." },
+    { "section": "Contact", "path": "/contact", "title": "Contact and Corrections", "blurb": "No form and no mailbox; where game, account and purchase help go and what a useful correction contains." }
+  ],
+  "officialSources": [
+    { "label": "Build an AI on Roblox", "url": "https://www.roblox.com/games/125668991074299/Build-an-AI" },
+    { "label": "dog go brrrrr group", "url": "https://www.roblox.com/groups/462910444" }
+  ]
+}

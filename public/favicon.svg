@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Build an AI Guide">
+  <rect width="64" height="64" rx="14" fill="#08111c"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="#1e3a4f" stroke-width="1"/>
+  <rect x="17.3" y="17.3" width="29.4" height="29.4" rx="3.8" fill="#0e1c2a" stroke="#e8a848" stroke-width="2.2"/>
+  <g stroke="#e8a848" stroke-width="1.9">
+    <path d="M22 10.2V17.3M29 10.2V17.3M36 10.2V17.3M43 10.2V17.3"/>
+    <path d="M22 46.7V53.8M29 46.7V53.8M36 46.7V53.8M43 46.7V53.8"/>
+    <path d="M10.2 22H17.3M10.2 29H17.3M10.2 36H17.3M10.2 43H17.3"/>
+    <path d="M46.7 22H53.8M46.7 29H53.8M46.7 36H53.8M46.7 43H53.8"/>
+  </g>
+  <rect x="25" y="25" width="14" height="14" rx="2" fill="#15283a" stroke="#5cd694" stroke-width="1.3"/>
+  <path d="M27.5 28.6H36.5M27.5 32H36.5M27.5 35.4H36.5" stroke="#5cd694" stroke-width="1.2"/>
+  <path d="M27.5 32H36.5" stroke="#ffd68c" stroke-width="1.2"/>
+  <circle cx="51" cy="11.5" r="1.5" fill="#5cd694"/>
+</svg>

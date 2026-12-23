@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-12-23T15:45:00+08:00",
+  "checked_tz": "Asia/Shanghai (UTC+08:00)",
+  "media": {
+    "gameIcon": {
+      "file": "media/game-icon.png",
+      "type": "image/png",
+      "width": 512,
+      "height": 512,
+      "sha256": "f9038a272e2174a9961eaaecd82fcb31ea3e3e3024f471f18f3c918043c0d9fd",
+      "basis": "Official Roblox listing artwork for universe 10776505075, stored locally for this fan guide under the same lawful-use basis as the rest of the portfolio's game guides."
+    },
+    "listingHero": {
+      "file": "media/listing-hero.png",
+      "type": "image/png",
+      "width": 768,
+      "height": 432,
+      "sha256": "57668affb27d923ca7a87e464b845baa8c9ffcdf6ca1755ddba823a95f32d77f",
+      "basis": "Official Roblox listing artwork for universe 10776505075, stored locally for this fan guide under the same lawful-use basis as the rest of the portfolio's game guides."
+    }
+  }
+}

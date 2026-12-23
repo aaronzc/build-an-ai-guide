@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-12-23T15:45:00+08:00",
+  "checked_tz": "Asia/Shanghai (UTC+08:00)",
+  "source": "Official Roblox groups API record for group 462910444, read 23 December 2026 15:45 CST.",
+  "group": {
+    "id": 462910444,
+    "name": "dog go brrrrr",
+    "description": "",
+    "memberCount": 36067,
+    "isVerified": false,
+    "ownerDisplayName": "Fifth_5",
+    "ownerVerified": true,
+    "url": "https://www.roblox.com/groups/462910444"
+  },
+  "community_tier": {
+    "groupId": 462910444,
+    "currentTier": 3,
+    "previousTier": 2,
+    "tierUpdatedTime": "2026-12-10T19:20:50.766Z",
+    "lastEvaluatedTime": "2026-12-10T19:20:50.766Z",
+    "capabilities": {
+      "isEligibleForUnrestrictedMessages": false
+    }
+  }
+}

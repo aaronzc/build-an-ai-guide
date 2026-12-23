@@ -1,0 +1,187 @@
+{
+  "checked_at": "2026-12-23T15:45:00+08:00",
+  "checked_tz": "Asia/Shanghai (UTC+08:00)",
+  "note": "Community-sourced findings from dated public code tables and YouTube results read on 23 December 2026. Every row is labelled community on the site; the official listing and game-pass API are the only T0 sources used here.",
+  "youtube_videos": [
+    {
+      "video_id": "1h0v2j69ENU",
+      "title": "Build An AI SMALL WAREHOUSE Full Guide! (Pro Tips & Tricks) Roblox",
+      "channel": "Gaming Dan",
+      "published_at": "2026-12-22T14:09:19Z",
+      "views": 939,
+      "topic": "Small warehouse",
+      "url": "https://www.youtube.com/watch?v=1h0v2j69ENU"
+    },
+    {
+      "video_id": "jCSBRWhx0qA",
+      "title": "How to FIX HEAT PROBLEMS in Build an AI (FULL COOLING GUIDE) Roblox",
+      "channel": "CHALLS",
+      "published_at": "2026-12-22T22:13:14Z",
+      "views": 69,
+      "topic": "Cooling and heat",
+      "url": "https://www.youtube.com/watch?v=jCSBRWhx0qA"
+    },
+    {
+      "video_id": "E6O-rqcaUAU",
+      "title": "BUILD AN AI SMALL WAREHOUSE FULL GUIDE (10M PER MINUTE & BEST SERVER SETUP) Roblox",
+      "channel": "Radex Tips",
+      "published_at": "2026-12-22T15:00:08Z",
+      "views": 549,
+      "topic": "Small warehouse",
+      "url": "https://www.youtube.com/watch?v=E6O-rqcaUAU"
+    },
+    {
+      "video_id": "YPv-yuCyv2c",
+      "title": "FULL GUIDE : BUILD APARTMENT | Build An AI Roblox",
+      "channel": "Bangsorabi",
+      "published_at": "2026-12-22T14:26:41Z",
+      "views": 621,
+      "topic": "Apartment / loft",
+      "url": "https://www.youtube.com/watch?v=YPv-yuCyv2c"
+    },
+    {
+      "video_id": "AHuLVOygXlM",
+      "title": "*NEW CODES* ALL WORKING CODES FOR BUILD AN AI IN DECEMBER 2026! ROBLOX BUILD AN AI CODES",
+      "channel": "EdgedSwordHD",
+      "published_at": "2026-12-22T15:13:14Z",
+      "views": 28,
+      "topic": "Codes",
+      "url": "https://www.youtube.com/watch?v=AHuLVOygXlM"
+    },
+    {
+      "video_id": "x-IEvL9yXx4",
+      "title": "Building an AI data centre in Roblox...",
+      "channel": "MR CRIBZ ROBLOX",
+      "published_at": "2026-12-21T13:00:03Z",
+      "views": 33670,
+      "topic": "Data centre",
+      "url": "https://www.youtube.com/watch?v=x-IEvL9yXx4"
+    }
+  ],
+  "player_reports": [
+    {
+      "topic": "Codes",
+      "claim": "Seven codes are listed as working by multiple dated community tables: 80KCCU, DESERT, SANDSTORM, 40KCCU, 20KCCU, GARAGE and OVERCLOCK.",
+      "status": "community",
+      "evidence": "At least six public code tables checked on 23 December 2026 list the same seven strings."
+    },
+    {
+      "topic": "Power",
+      "claim": "Community guides describe the starting garage as two 1,800 W circuits, with breakers that trip when a circuit is overloaded.",
+      "status": "community",
+      "evidence": "Dated community guides and a cooling walkthrough published 22 December 2026; the official listing warns about the breaker but prints no wattage."
+    },
+    {
+      "topic": "Heat",
+      "claim": "A hot room slows training; community guides describe opening the garage door, filling fan slots and adding cooling as the fixes.",
+      "status": "community",
+      "evidence": "Community cooling walkthrough published 22 December 2026 and dated written guides; the official listing says do not let the room overheat."
+    },
+    {
+      "topic": "Cables",
+      "claim": "A rig needs both a power lead to a wall outlet and a network lead to the router before it trains.",
+      "status": "community",
+      "evidence": "Dated community beginner guides checked on 23 December 2026; the official listing says to plug in every cable."
+    },
+    {
+      "topic": "Contracts",
+      "claim": "The Third Contract Slot pass raises simultaneous contracts to three; community guides describe contracts through an in-game Mail app.",
+      "status": "community",
+      "evidence": "Official pass text says 'Run three contracts at once. Forever.'; the Mail app location is community-reported."
+    },
+    {
+      "topic": "Server output",
+      "claim": "A viewer of a 22 December 2026 small-warehouse walkthrough asked why several servers stalled near 105,000 per minute. The question is unanswered in the public comments.",
+      "status": "community",
+      "evidence": "Comment on a YouTube walkthrough published 22 December 2026; this is a player question, not a confirmed cap."
+    }
+  ],
+  "locations": [
+    {
+      "name": "Garage",
+      "stage": 1,
+      "official_text": "Build a computer by hand in your garage, plug it in and train your very own AI.",
+      "community_note": "The starting room. Community guides describe two wall circuits and a room that heats up as rigs are added."
+    },
+    {
+      "name": "City loft",
+      "stage": 2,
+      "official_text": "Move from your garage to a city loft.",
+      "community_note": "A larger indoor space. A community walkthrough published 22 December 2026 calls the apartment stage one of the harder moves."
+    },
+    {
+      "name": "Brick warehouse",
+      "stage": 3,
+      "official_text": "then a brick warehouse full of server racks.",
+      "community_note": "The rack stage. Community videos published 22 December 2026 walk through a 'small warehouse' setup and its server layout."
+    },
+    {
+      "name": "Desert data center",
+      "stage": 4,
+      "official_text": "NEW: buy land out in the desert, hire an architect and a crew builds your biggest data center yet!",
+      "community_note": "The newest listed stage. The official listing gives no price, size or unlock condition for the land."
+    }
+  ],
+  "named_parts": [
+    {
+      "name": "Cards",
+      "kind": "Graphics card",
+      "named_in": "Official listing",
+      "text": "The listing names cards among the parts you fit by hand; it prints no card names."
+    },
+    {
+      "name": "Chips",
+      "kind": "Processor",
+      "named_in": "Official listing",
+      "text": "The listing names chips among the parts you fit by hand; it prints no chip names."
+    },
+    {
+      "name": "Fans",
+      "kind": "Cooling",
+      "named_in": "Official listing",
+      "text": "The listing names fans among the parts you fit by hand and warns that the room can overheat."
+    },
+    {
+      "name": "Power",
+      "kind": "Power supply",
+      "named_in": "Official listing",
+      "text": "The listing names power among the parts you fit by hand and warns that cables can trip the breaker."
+    },
+    {
+      "name": "Varro Halo 160",
+      "kind": "Graphics card",
+      "named_in": "OP Pack and Borealis PC pass descriptions",
+      "text": "The OP Pack calls it 'shop-only'; the Borealis PC lists two of them and prints 320 TF for the pair."
+    },
+    {
+      "name": "Varro Apex 40",
+      "kind": "Graphics card",
+      "named_in": "OP Pack pass description",
+      "text": "The OP Pack includes two Varro Apex 40s. The pass text prints no TF figure for them."
+    },
+    {
+      "name": "Stanza Aurora",
+      "kind": "PC case",
+      "named_in": "OP Pack and VIP pass descriptions",
+      "text": "A white glass PC case with RGB lights, included in both the OP Pack and VIP."
+    },
+    {
+      "name": "Hearth 1600",
+      "kind": "Power supply",
+      "named_in": "OP Pack pass description",
+      "text": "Included in the OP Pack. The pass text prints the name but no separate wattage sentence."
+    },
+    {
+      "name": "Tally 32 GB",
+      "kind": "Memory",
+      "named_in": "OP Pack pass description",
+      "text": "Two Tally 32 GB sticks are included in the OP Pack."
+    },
+    {
+      "name": "Stanza Borealis",
+      "kind": "Liquid-cooled tower",
+      "named_in": "Borealis PC pass description",
+      "text": "A built tower with two Varro Halos, 320 TF and a claimed 10 degrees cooler than the room; the pass record is not for sale at this check."
+    }
+  ]
+}

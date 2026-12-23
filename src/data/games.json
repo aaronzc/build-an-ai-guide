@@ -1,0 +1,47 @@
+{
+  "checked_at": "2026-12-23T15:45:00+08:00",
+  "checked_tz": "Asia/Shanghai (UTC+08:00)",
+  "source": "Official Roblox games API record for universe 10776505075 and votes record, read 23 December 2026 15:45 CST.",
+  "game": {
+    "id": 10776505075,
+    "rootPlaceId": 125668991074299,
+    "name": "Build an AI",
+    "canonicalUrl": "https://www.roblox.com/games/125668991074299/Build-an-AI",
+    "creator": {
+      "id": 462910444,
+      "name": "dog go brrrrr",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "description": "Build a computer by hand in your garage, plug it in and train your very own AI. Then grow it into a whole data center!\n\n📦 Carry the boxes in and fit every part yourself: cards, chips, fans and power\n🔌 Plug in every cable, but don't trip the breaker or let the room overheat\n🤖 Watch your AI learn on screen, generation after generation, and earn cash from it\n🏆 Ace its tests for an S grade and climb the Top models board\n🏙️ Move from your garage to a city loft, then a brick warehouse full of server racks\n🏜️ NEW: buy land out in the desert, hire an architect and a crew builds your biggest data center yet!",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "",
+    "universeAvatarType": "MorphToR15",
+    "maxPlayers": 6,
+    "playing": 37552,
+    "visits": 46016070,
+    "favoritedCount": 177397,
+    "created": "2026-11-14T03:20:32.835Z",
+    "updated": "2026-12-23T04:52:18.002Z"
+  },
+  "votes": {
+    "upVotes": 56474,
+    "downVotes": 7112
+  },
+  "badges_published": 0,
+  "official_facts_used": [
+    "name",
+    "description",
+    "creator",
+    "created",
+    "updated",
+    "playing",
+    "visits",
+    "favoritedCount",
+    "maxPlayers",
+    "genre_l1",
+    "votes"
+  ]
+}

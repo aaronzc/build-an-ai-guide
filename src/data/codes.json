@@ -1,0 +1,119 @@
+{
+  "checked_at": "2026-12-23T15:45:00+08:00",
+  "checked_tz": "Asia/Shanghai (UTC+08:00)",
+  "official_listing": {
+    "checked_at": "2026-12-23T15:45:00+08:00",
+    "source": "Official Roblox listing description for universe 10776505075, read 23 December 2026.",
+    "listing_description_contains_code_strings": false,
+    "note": "The official listing description checked on 23 December 2026 prints no code strings and no ACTIVE CODES block."
+  },
+  "publication_rule": "Every row below is community-reported: it is listed by several dated public code tables read on 23 December 2026 and was not printed by the developer in the official listing. Rewards bind to the tables that list each code.",
+  "publishable_new_codes": [],
+  "expired": [],
+  "redemption": {
+    "tier": "community",
+    "independent_confirmations": 6,
+    "checked_at": "2026-12-23T15:45:00+08:00",
+    "steps": [
+      "Open Build an AI on Roblox and wait until you are inside the game.",
+      "Open the in-game menu and go to Settings, then the Game tab. Community reports also name M as a shortcut that opens the menu.",
+      "Paste the code into the code box exactly as printed. The codes are letter-and-number strings with no spaces.",
+      "Press Redeem and check the reward: GPU Crates arrive as items, timed boosts start immediately, and the statue is a cosmetic.",
+      "If the box rejects the string, rejoin the server and try again before assuming the code is dead."
+    ]
+  },
+  "failure_cases": [
+    "The code was retired after 23 December 2026 without an announcement: the listing prints no expiry dates, so a code can stop working at any time.",
+    "The string was typed with a space or the wrong letters: 80KCCU and 40KCCU differ by one digit.",
+    "The reward was already redeemed on this Roblox account.",
+    "The reward is a timed boost, so it can expire while you are away from the game.",
+    "The server has not finished saving a recent redemption: rejoin and check before retrying."
+  ],
+  "where_new_codes_appear": "The official listing carried no codes at the 23 December 2026 check. New strings are reported by community code tables first; the listing itself is not a reliable place to look.",
+  "expiry_note": "No official expiry dates are published. The most recent community tables checked on 23 December 2026 still list all seven rows as working.",
+  "counts": {
+    "active": 0,
+    "community": 7,
+    "expired": 0,
+    "total_rows": 7
+  },
+  "codes": [
+    {
+      "string": "80KCCU",
+      "reward": "Marble Statue of Your Own Avatar",
+      "status": "community",
+      "publication_verdict": "community_report",
+      "first_reported": "2026-12-15",
+      "checked_at": "2026-12-23T15:45:00+08:00",
+      "independent_confirmations": 6,
+      "expired": false,
+      "reward_note": "Cosmetic statue. Listed by the newest community tables checked on 23 December 2026."
+    },
+    {
+      "string": "DESERT",
+      "reward": "2x Cash for 15 minutes",
+      "status": "community",
+      "publication_verdict": "community_report",
+      "first_reported": "2026-12-11",
+      "checked_at": "2026-12-23T15:45:00+08:00",
+      "independent_confirmations": 6,
+      "expired": false,
+      "reward_note": "A minority of tables say 10 minutes; most dated tables checked on 23 December 2026 say 15 minutes."
+    },
+    {
+      "string": "SANDSTORM",
+      "reward": "2x Training for 15 minutes",
+      "status": "community",
+      "publication_verdict": "community_report",
+      "first_reported": "2026-12-11",
+      "checked_at": "2026-12-23T15:45:00+08:00",
+      "independent_confirmations": 6,
+      "expired": false,
+      "reward_note": "A minority of tables say 10 minutes; most dated tables checked on 23 December 2026 say 15 minutes."
+    },
+    {
+      "string": "40KCCU",
+      "reward": "2 GPU Crates",
+      "status": "community",
+      "publication_verdict": "community_report",
+      "first_reported": "2026-12-11",
+      "checked_at": "2026-12-23T15:45:00+08:00",
+      "independent_confirmations": 6,
+      "expired": false,
+      "reward_note": "Crates contain graphics cards; the tables do not state the drop odds."
+    },
+    {
+      "string": "20KCCU",
+      "reward": "1 GPU Crate",
+      "status": "community",
+      "publication_verdict": "community_report",
+      "first_reported": "2026-12-06",
+      "checked_at": "2026-12-23T15:45:00+08:00",
+      "independent_confirmations": 6,
+      "expired": false,
+      "reward_note": "One table describes the crate as opening right away; no drop odds are published."
+    },
+    {
+      "string": "GARAGE",
+      "reward": "2x Cash for 10 minutes",
+      "status": "community",
+      "publication_verdict": "community_report",
+      "first_reported": "2026-12-06",
+      "checked_at": "2026-12-23T15:45:00+08:00",
+      "independent_confirmations": 6,
+      "expired": false,
+      "reward_note": "Timed cash boost; use it while your models are actively earning."
+    },
+    {
+      "string": "OVERCLOCK",
+      "reward": "2x Training for 10 minutes",
+      "status": "community",
+      "publication_verdict": "community_report",
+      "first_reported": "2026-12-06",
+      "checked_at": "2026-12-23T15:45:00+08:00",
+      "independent_confirmations": 6,
+      "expired": false,
+      "reward_note": "Timed training boost; use it while a generation is in progress."
+    }
+  ]
+}

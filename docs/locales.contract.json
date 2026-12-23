@@ -1,0 +1,33 @@
+{
+  "site": "build-an-ai-guide",
+  "default_locale": "en",
+  "locales": ["en"],
+  "planned_locales": ["en", "tl", "es", "pt", "de"],
+  "base_paths": [
+    "/",
+    "/codes",
+    "/how-to-play",
+    "/game-passes",
+    "/pc-parts",
+    "/ai-training",
+    "/data-center",
+    "/updates",
+    "/about",
+    "/privacy",
+    "/contact"
+  ],
+  "primary_order": [
+    "/",
+    "/codes",
+    "/how-to-play",
+    "/game-passes",
+    "/pc-parts",
+    "/ai-training",
+    "/data-center",
+    "/updates"
+  ],
+  "footer_order": ["/about", "/privacy", "/contact"],
+  "expected_public_urls": 11,
+  "default_locale_without_prefix": true,
+  "basis": "Launch is English-only per owner standard. The planned set is a hypothesis for the next expansion round: Roblox's largest audience countries (United States, Brazil, Philippines) plus the Spanish-speaking and German markets, restricted to AdSense-supported languages. Filipino uses tl in both roles. A locale joins LOCALES only with a complete dictionary copy and an independent translation-review receipt."
+}
