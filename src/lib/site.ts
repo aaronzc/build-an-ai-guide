@@ -1,7 +1,7 @@
 export const SITE_NAME = "Build an AI Guide";
 
 /** Canonical origin — pages.dev fallback until buildanai.top is bound. */
-export const SITE_FALLBACK_ORIGIN = "https://build-an-ai-guide.pages.dev";
+export const SITE_FALLBACK_ORIGIN = "https://buildanai.top";
 
 export const ADSENSE_PUBLISHER_ID = "ca-pub-1751212163990879";
 
